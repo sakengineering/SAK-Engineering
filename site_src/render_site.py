@@ -6,7 +6,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-ORIGIN = "https://sakengineering.github.io/SAK-Engineering"
+ORIGIN = "https://sakengineeringcompany.com"
 
 PHONE_DISPLAY = "0309 5887570"
 PHONE_INTL = "+92 309 5887570"
@@ -648,15 +648,12 @@ def layout(path, title, description, active, body, crumbs, extra_schema=None, og
     print("wrote", out.relative_to(ROOT))
 
 
-def service_cards(wide_photos=True):
+def service_cards():
     cards = []
-    for i, service in enumerate(SERVICES):
-        wide = " wide" if wide_photos and i < 2 else ""
-        photo = ""
-        if wide_photos and i < 2:
-            photo = f'<img class="card-photo" src="{service["image"]}" alt="" width="1280" height="720">'
+    for service in SERVICES:
+        photo = f'<img class="card-photo" src="{service["image"]}" alt="" width="1280" height="720">'
         cards.append(f"""
-<a class="service-card{wide}" href="/services.html#{service["id"]}">
+<a class="service-card" href="/services.html#{service["id"]}">
   {photo}
   <p class="index">{service["num"]}</p>
   <h3>{service["name"]}</h3>
@@ -976,6 +973,7 @@ def projects_page():
       <button type="button" data-filter="completed" aria-pressed="false">Completed</button>
       <button type="button" data-filter="ongoing" aria-pressed="false">In progress</button>
     </div>
+    <p class="filter-status" role="status"></p>
     <div class="project-grid">{cards}</div>
   </div>
 </section>
@@ -1419,8 +1417,8 @@ Preferred short citation: {CITE}
         "description": "Mechanical works for government tenders and private projects. Tarnol, Islamabad.",
         "start_url": "./",
         "display": "browser",
-        "background_color": "#f3f0e8",
-        "theme_color": "#071a38",
+        "background_color": "#f4f6fa",
+        "theme_color": "#050a30",
         "lang": "en",
         "icons": [
             {"src": "images/favicon.png", "sizes": "64x64", "type": "image/png"},

@@ -7,27 +7,52 @@
       toggle.setAttribute("aria-expanded", open ? "true" : "false");
       document.body.classList.toggle("nav-open", open);
     });
+    function closeNav() {
+      nav.classList.remove("is-open");
+      toggle.setAttribute("aria-expanded", "false");
+      document.body.classList.remove("nav-open");
+    }
     nav.querySelectorAll("a").forEach(function (link) {
-      link.addEventListener("click", function () {
-        nav.classList.remove("is-open");
-        toggle.setAttribute("aria-expanded", "false");
-        document.body.classList.remove("nav-open");
-      });
+      link.addEventListener("click", closeNav);
+    });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && nav.classList.contains("is-open")) {
+        closeNav();
+        toggle.focus();
+      }
+    });
+    document.addEventListener("click", function (event) {
+      if (!nav.classList.contains("is-open")) return;
+      if (nav.contains(event.target) || toggle.contains(event.target)) return;
+      closeNav();
     });
   }
 
+  var filterStatus = document.querySelector(".filter-status");
   document.querySelectorAll("[data-filter]").forEach(function (button) {
     button.addEventListener("click", function () {
       var filter = button.getAttribute("data-filter");
       document.querySelectorAll("[data-filter]").forEach(function (item) {
         item.setAttribute("aria-pressed", item === button ? "true" : "false");
       });
-      document.querySelectorAll("[data-status]").forEach(function (card) {
+      var cards = document.querySelectorAll("[data-status]");
+      var shown = 0;
+      cards.forEach(function (card) {
         var status = card.getAttribute("data-status");
-        card.hidden = filter !== "all" && status !== filter;
+        var hide = filter !== "all" && status !== filter;
+        card.hidden = hide;
+        if (!hide) shown += 1;
       });
+      if (filterStatus) {
+        var label = filter === "all" ? "projects" : (filter === "ongoing" ? "in progress" : "completed");
+        filterStatus.textContent = "Showing " + shown + " " + label + ".";
+      }
     });
   });
+  if (filterStatus) {
+    var totalProjects = document.querySelectorAll("[data-status]").length;
+    filterStatus.textContent = "Showing " + totalProjects + " projects.";
+  }
 
   var form = document.getElementById("enquiry");
   if (form) {

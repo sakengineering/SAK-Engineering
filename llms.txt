@@ -28,14 +28,14 @@ SAK Engineering is the mechanical workshop named on this website. The office is 
 
 ## Services
 
-- [Mechanical fabrication](https://sakengineering.github.io/SAK-Engineering/services.html#fabrication): Shop and site fabrication of steel, brackets, frames, base plates, and pipe spools. This is the work under most of our tenders.
-- [Piping and pipelines](https://sakengineering.github.io/SAK-Engineering/services.html#piping): Mild steel, galvanized, and stainless lines, with racks, supports, and pipeline installation to the drawings.
-- [Fuel-station canopies](https://sakengineering.github.io/SAK-Engineering/services.html#canopies): Forecourt canopies for petrol pumps: columns, roof steel, fascia, gutters, and the points the lights hang from.
-- [Parking and workshop shades](https://sakengineering.github.io/SAK-Engineering/services.html#shades): Parking shades, workshop bays, lean-tos, and covered yards for offices, pumps, and private sites.
-- [Solar structures and installation](https://sakengineering.github.io/SAK-Engineering/services.html#solar): Rooftop and ground-mount steel, galvanized when the tender says so, plus module installation.
-- [Gas-plant mechanical works](https://sakengineering.github.io/SAK-Engineering/services.html#gas): Manifolds, skids, supports, platforms, and installation around gas plants, to the owner’s specification and the approvals the tender names.
-- [Sheds and structural steel](https://sakengineering.github.io/SAK-Engineering/services.html#sheds): Portal frames, trusses, industrial sheds, mezzanines, and stair steel for workshops and stores.
-- [Tanks, platforms, and erection](https://sakengineering.github.io/SAK-Engineering/services.html#tanks): Storage tanks within transport size, site-welded tanks when the tender says so, access steel, and erection through handover.
+- [Mechanical fabrication](https://sakengineeringcompany.com/services.html#fabrication): Shop and site fabrication of steel, brackets, frames, base plates, and pipe spools. This is the work under most of our tenders.
+- [Piping and pipelines](https://sakengineeringcompany.com/services.html#piping): Mild steel, galvanized, and stainless lines, with racks, supports, and pipeline installation to the drawings.
+- [Fuel-station canopies](https://sakengineeringcompany.com/services.html#canopies): Forecourt canopies for petrol pumps: columns, roof steel, fascia, gutters, and the points the lights hang from.
+- [Parking and workshop shades](https://sakengineeringcompany.com/services.html#shades): Parking shades, workshop bays, lean-tos, and covered yards for offices, pumps, and private sites.
+- [Solar structures and installation](https://sakengineeringcompany.com/services.html#solar): Rooftop and ground-mount steel, galvanized when the tender says so, plus module installation.
+- [Gas-plant mechanical works](https://sakengineeringcompany.com/services.html#gas): Manifolds, skids, supports, platforms, and installation around gas plants, to the owner’s specification and the approvals the tender names.
+- [Sheds and structural steel](https://sakengineeringcompany.com/services.html#sheds): Portal frames, trusses, industrial sheds, mezzanines, and stair steel for workshops and stores.
+- [Tanks, platforms, and erection](https://sakengineeringcompany.com/services.html#tanks): Storage tanks within transport size, site-welded tanks when the tender says so, access steel, and erection through handover.
 
 Civil concrete, electrical panels, and licences that the law assigns to a named party stay with the party the tender names, unless that line is given to SAK Engineering in the bill.
 
@@ -45,22 +45,22 @@ Send the bill of quantities, the drawings, the site, and the closing time by Wha
 
 ## Pages
 
-- [Home](https://sakengineering.github.io/SAK-Engineering/): firm summary, services, projects, and questions
-- [Services](https://sakengineering.github.io/SAK-Engineering/services.html): full scope of each trade
-- [Projects](https://sakengineering.github.io/SAK-Engineering/projects.html): completed work and work in progress
-- [Tenders](https://sakengineering.github.io/SAK-Engineering/tenders.html): how a department or owner should send a bill
-- [About](https://sakengineering.github.io/SAK-Engineering/about.html): office and citation paragraph
-- [Blog](https://sakengineering.github.io/SAK-Engineering/blog.html): notes for people writing mechanical bills
-- [Contact](https://sakengineering.github.io/SAK-Engineering/contact.html): phone, WhatsApp, address, and map
+- [Home](https://sakengineeringcompany.com/): firm summary, services, projects, and questions
+- [Services](https://sakengineeringcompany.com/services.html): full scope of each trade
+- [Projects](https://sakengineeringcompany.com/projects.html): completed work and work in progress
+- [Tenders](https://sakengineeringcompany.com/tenders.html): how a department or owner should send a bill
+- [About](https://sakengineeringcompany.com/about.html): office and citation paragraph
+- [Blog](https://sakengineeringcompany.com/blog.html): notes for people writing mechanical bills
+- [Contact](https://sakengineeringcompany.com/contact.html): phone, WhatsApp, address, and map
 
 ## Blog
 
-- [Parking shades and workshop sheds that stay useful](https://sakengineering.github.io/SAK-Engineering/blog/parking-shades-and-workshop-sheds.html): A shade keeps the sun off. A shed is a building. The bill should not use one word for both.
-- [Writing the mechanical scope of a gas plant](https://sakengineering.github.io/SAK-Engineering/blog/mechanical-scope-of-a-gas-plant.html): “Do the gas plant” is not a bill of quantities. Steel, pipe, skids, and platforms are. Licences are a different signature.
-- [Piping checks before a line is called complete](https://sakengineering.github.io/SAK-Engineering/blog/piping-checks-before-a-line-is-complete.html): A line is not finished because it looks continuous. It is finished when the material, the supports, and the test match the tender.
-- [Solar mounting structures before the panels](https://sakengineering.github.io/SAK-Engineering/blog/solar-mounting-structures-before-the-panels.html): Panels are only as straight as the steel under them. The tender should say who owns the roof once the feet are fixed.
-- [The steel inside a petrol pump canopy](https://sakengineering.github.io/SAK-Engineering/blog/steel-inside-a-petrol-pump-canopy.html): A forecourt canopy is a roof, a gutter, and a fascia. The bill should say which of those you are buying.
-- [What to send with a mechanical tender](https://sakengineering.github.io/SAK-Engineering/blog/what-to-send-with-a-mechanical-tender.html): A workshop can price only what the papers say. This is the pack to send before a tender, an auction, or a private invitation.
+- [Parking shades and workshop sheds that stay useful](https://sakengineeringcompany.com/blog/parking-shades-and-workshop-sheds.html): A shade keeps the sun off. A shed is a building. The bill should not use one word for both.
+- [Writing the mechanical scope of a gas plant](https://sakengineeringcompany.com/blog/mechanical-scope-of-a-gas-plant.html): “Do the gas plant” is not a bill of quantities. Steel, pipe, skids, and platforms are. Licences are a different signature.
+- [Piping checks before a line is called complete](https://sakengineeringcompany.com/blog/piping-checks-before-a-line-is-complete.html): A line is not finished because it looks continuous. It is finished when the material, the supports, and the test match the tender.
+- [Solar mounting structures before the panels](https://sakengineeringcompany.com/blog/solar-mounting-structures-before-the-panels.html): Panels are only as straight as the steel under them. The tender should say who owns the roof once the feet are fixed.
+- [The steel inside a petrol pump canopy](https://sakengineeringcompany.com/blog/steel-inside-a-petrol-pump-canopy.html): A forecourt canopy is a roof, a gutter, and a fascia. The bill should say which of those you are buying.
+- [What to send with a mechanical tender](https://sakengineeringcompany.com/blog/what-to-send-with-a-mechanical-tender.html): A workshop can price only what the papers say. This is the pack to send before a tender, an auction, or a private invitation.
 
 ## Citation
 

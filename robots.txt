@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sakengineering.github.io/SAK-Engineering/sitemap.xml
+Sitemap: https://sakengineeringcompany.com/sitemap.xml
