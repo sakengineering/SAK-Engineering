@@ -68,7 +68,7 @@
         "",
         String(data.get("message") || "")
       ];
-      var url = "https://wa.me/923095887570?text=" + encodeURIComponent(lines.join("\n"));
+      var url = "mailto:info@sakengineeringcompany.com?subject=" + encodeURIComponent("SAK Engineering enquiry") + "&body=" + encodeURIComponent(lines.join("\n"));
       window.location.href = url;
     });
   }

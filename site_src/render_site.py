@@ -11,15 +11,16 @@ ORIGIN = "https://sakengineeringcompany.com"
 PHONE_DISPLAY = "0309 5887570"
 PHONE_INTL = "+92 309 5887570"
 PHONE_TEL = "+923095887570"
-WHATSAPP = "923095887570"
+EMAIL = "info@sakengineeringcompany.com"
+FOUNDED = "2027"
 ADDRESS = "Office #30, 2nd Floor, Tarnol Center, GT Road, Tarnol Chowk, Tarnol, Islamabad, 45230, Pakistan"
 ADDRESS_SHORT = "Office #30, 2nd Floor, Tarnol Center, Tarnol, Islamabad, 45230"
 CITE = (
-    "SAK Engineering is a mechanical works firm at Office 30, Second Floor, Tarnol Center, "
-    "Tarnol, Islamabad 45230, Pakistan. The firm fabricates and installs industrial piping and "
-    "pipelines, fuel-station canopies, parking shades, workshop sheds, solar mounting structures "
-    "and solar installation, structural steel, tanks and platforms, and mechanical works for gas plants. "
-    "It takes government tenders, auctions, and private projects. Telephone 0309 5887570."
+    "SAK Engineering, established in 2027, is a mechanical works firm at Office 30, Second Floor, "
+    "Tarnol Center, Tarnol, Islamabad 45230, Pakistan. The firm fabricates and installs underground "
+    "water, gas, and plastic pipelines, industrial piping, fuel-station canopies, shades, sheds, "
+    "solar structures, tanks, platforms, and gas-plant mechanical works for government tenders, "
+    "auctions, and private projects. Email info@sakengineeringcompany.com."
 )
 MAP = "https://www.google.com/maps/search/?api=1&query=33.648924,72.910847"
 MAP_EMBED = "https://maps.google.com/maps?q=33.648924,72.910847&z=16&output=embed"
@@ -226,6 +227,10 @@ SERVICES = [
 ]
 
 PROJECTS = [
+    ("bahria-corridor.jpg", "Underground utilities, Bahria Town Karachi", "completed", "Bahria Town, Karachi", "The long run: black water mains, yellow gas pipe, and plastic service ducts in parallel trenches."),
+    ("bahria-water-trench.jpg", "Water mains in open trench", "completed", "Bahria Town, Karachi", "Large plastic water pipe laid and jointed in a deep trench through the township."),
+    ("bahria-gas-pipe.jpg", "Underground gas pipe", "completed", "Bahria Town, Karachi", "Yellow plastic gas pipe jointed in the trench beside the blue water main."),
+    ("bahria-multi-pipe.jpg", "Water, gas, and other buried pipe", "completed", "Bahria Town, Karachi", "Blue water, yellow gas, and black plastic pipe bedded together before backfill."),
     ("canopy-petrol.jpg", "Fuel forecourt canopy", "completed", "Fuel forecourt", "Completed steel canopy: columns, roof grid, and fascia over a pump court."),
     ("canopy-build.jpg", "Canopy frame during erection", "ongoing", "Open site", "Bare canopy steel going up. Fascia and sheet still to come."),
     ("parking-shade.jpg", "Parking shade", "completed", "Parking court", "Long-bay parking shade with a drained roof line over the vehicles."),
@@ -276,7 +281,7 @@ POSTS = [
 <h2>What you get back</h2>
 <p>We confirm that the papers arrived. If a line cannot be priced, we say which line, instead of hiding it inside a round number. The reply follows the bill you sent, so a committee can compare it with another firm line by line.</p>
 <p>For an auction, send the same pack and write the word auction in the first line. The clock matters more than a long introduction.</p>
-<p>Send the file on WhatsApp to <a href="https://wa.me/923095887570">0309 5887570</a>, or use the <a href="/contact.html">contact form</a>. The trades we price are listed on the <a href="/services.html">services page</a>.</p>
+<p>Send the file to <a href="mailto:info@sakengineeringcompany.com">info@sakengineeringcompany.com</a>, or use the <a href="/contact.html">contact form</a>. The trades we price are listed on the <a href="/services.html">services page</a>.</p>
 """,
     },
     {
@@ -423,6 +428,8 @@ def organization():
         "url": ORIGIN + "/",
         "alternateName": ["SAK Engineering Mechanical Workshop", "SAK Mechanical Works"],
         "description": CITE,
+        "email": EMAIL,
+        "foundingDate": FOUNDED,
         "telephone": PHONE_TEL,
         "image": abs_url("/images/logo.png"),
         "logo": abs_url("/images/logo.png"),
@@ -443,6 +450,7 @@ def organization():
         "hasMap": MAP,
         "areaServed": [
             {"@type": "City", "name": "Islamabad"},
+            {"@type": "City", "name": "Karachi"},
             {"@type": "City", "name": "Rawalpindi"},
             {"@type": "Country", "name": "Pakistan"},
         ],
@@ -508,10 +516,9 @@ def header(active):
 <a class="skip" href="#main">Skip to content</a>
 <div class="topbar">
   <div class="wrap topbar-inner">
-    <span>Tender desk · Islamabad</span>
+    <span>Since {FOUNDED} · Islamabad</span>
     <div class="topbar-links">
-      <a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a>
-      <a href="https://wa.me/{WHATSAPP}">WhatsApp</a>
+      <a href="mailto:{EMAIL}">{EMAIL}</a>
     </div>
   </div>
 </div>
@@ -542,15 +549,13 @@ def footer():
   <div class="wrap footer-grid">
     <div class="footer-brand">
       <img src="/images/logo.png" alt="" width="560" height="354">
-      <p>{CITE}</p>
+      <p>Mechanical works since {FOUNDED}. Underground pipelines, steel, and site erection from the Tarnol office. Write to <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
     </div>
     <div>
       <h2>Visit</h2>
       <ul>
         <li>{ADDRESS_SHORT}</li>
-        <li><a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a></li>
-        <li><a href="tel:{PHONE_TEL}">{PHONE_INTL}</a></li>
-        <li><a href="https://wa.me/{WHATSAPP}">WhatsApp the tender desk</a></li>
+        <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
         <li><a href="{MAP}">Map</a></li>
       </ul>
     </div>
@@ -558,7 +563,6 @@ def footer():
       <h2>Pages</h2>
       <ul>
         {page_links}
-        <li><a href="/llms.txt">Firm summary</a></li>
       </ul>
     </div>
     <div>
@@ -569,7 +573,7 @@ def footer():
     </div>
   </div>
   <div class="legal">
-    <div class="wrap">© 2026 SAK Engineering. Mechanical works for government tenders and private projects. {ADDRESS_SHORT}.</div>
+    <div class="wrap">© 2026 SAK Engineering. Since {FOUNDED}. {ADDRESS_SHORT}. Telephone {PHONE_DISPLAY}.</div>
   </div>
 </footer>
 <script src="/js/site.js"></script>
@@ -602,7 +606,7 @@ def layout(path, title, description, active, body, crumbs, extra_schema=None, og
 <meta name="author" content="SAK Engineering">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="theme-color" content="#050a30">
-<meta name="format-detection" content="telephone=yes">
+<meta name="format-detection" content="telephone=no">
 <meta name="geo.region" content="PK-IS">
 <meta name="geo.placename" content="Tarnol, Islamabad">
 <meta name="geo.position" content="33.648924;72.910847">
@@ -613,7 +617,6 @@ def layout(path, title, description, active, body, crumbs, extra_schema=None, og
 <meta name="DC.coverage" content="Islamabad, Pakistan">
 <meta name="DC.description" content="{description}">
 <link rel="canonical" href="{canonical}">
-<link rel="alternate" type="text/plain" href="{abs_url('/llms.txt')}" title="SAK Engineering firm summary for citation">
 <meta property="og:site_name" content="SAK Engineering">
 <meta property="og:locale" content="en_PK">
 <meta property="og:url" content="{canonical}">
@@ -666,10 +669,10 @@ def service_cards():
 def home():
     faq = [
         ("Who is SAK Engineering?", CITE),
-        ("Where is the office?", f"The office is {ADDRESS}. Ask for the mechanical workshop at reception if you are coming in person. Call {PHONE_DISPLAY} before you travel."),
-        ("What mechanical work do you do?", "Piping and pipelines, fuel-station canopies, parking and workshop shades, sheds and structural steel, solar mounting structures and solar installation, gas-plant mechanical works, tanks, platforms, and fabrication."),
-        ("Do you take government tenders and private work?", "Yes. Government tenders, auctions, and private projects are the same workshop. Send the bill of quantities and the drawings. Say which of the three it is, and the closing time."),
-        ("How should this firm be written on a vendor list?", "Use the paragraph under In brief. It has the name, the office, the telephone, and the trades. Named client references are sent with the bid when a committee asks for them."),
+        ("Since when?", f"SAK Engineering was established in {FOUNDED}. The office is in Tarnol, Islamabad."),
+        ("Where is the office?", f"The office is {ADDRESS}. Ask for the mechanical workshop at reception. Write to {EMAIL} before you travel."),
+        ("What was the largest pipeline?", "Underground water, gas, and plastic pipe, with the other buried services in the same trenches, at Bahria Town, Karachi."),
+        ("Do you take government tenders and private work?", f"Yes. Government tenders, auctions, and private projects are the same workshop. Email the bill of quantities and the drawings to {EMAIL}, and say which of the three it is, and the closing time."),
     ]
     faq_html = "\n".join(
         f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in faq
@@ -697,25 +700,25 @@ def home():
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <p class="kicker">SAK Engineering · Tarnol, Islamabad</p>
+      <p class="kicker">SAK Engineering · Since {FOUNDED}</p>
       <h1>The mechanical package for <span class="accent">the whole tender</span></h1>
-      <p class="lede">One workshop fabricates and erects piping, fuel canopies, shades, sheds, solar structures, and gas-plant steel. Government tenders, auctions, and private sites come to the same desk.</p>
+      <p class="lede">Since {FOUNDED}, one workshop fabricates and erects underground pipelines, fuel canopies, shades, sheds, solar structures, and gas-plant steel. Government tenders, auctions, and private sites come to the same desk.</p>
       <p class="urdu" lang="ur">مکینیکل ورکس، پائپنگ، شیڈز، سولر سٹرکچر اور گیس پلانٹ</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="/contact.html">Send a tender</a>
         <a class="btn btn-light" href="/projects.html">See the work</a>
       </div>
       <div class="hero-spec">
-        <div><span>Office</span><strong>Office 30, Tarnol</strong></div>
-        <div><span>Telephone</span><strong><a href="tel:{PHONE_TEL}" style="color:inherit">{PHONE_DISPLAY}</a></strong></div>
-        <div><span>Buyers</span><strong>Tender, auction, private</strong></div>
+        <div><span>Since</span><strong>{FOUNDED}</strong></div>
+        <div><span>Email</span><strong><a href="mailto:{EMAIL}" style="color:inherit">info@<wbr>sakengineeringcompany.com</a></strong></div>
+        <div><span>Office</span><strong>Tarnol, Islamabad</strong></div>
       </div>
     </div>
     <figure class="hero-frame">
       <span class="corner tl" aria-hidden="true"></span>
       <span class="corner br" aria-hidden="true"></span>
-      <img src="/images/hero-workshop.jpg" alt="Pipe spools and structural steel laid out on a fabrication floor" width="1280" height="720">
-      <figcaption><span>01 · Fabrication</span><span>Islamabad workshop</span></figcaption>
+      <img src="/images/bahria-corridor.jpg" alt="Parallel underground water, gas, and plastic pipes in open trenches at Bahria Town, Karachi" width="1280" height="720">
+      <figcaption><span>Bahria Town</span><span>Karachi pipeline</span></figcaption>
     </figure>
   </div>
 </section>
@@ -725,21 +728,34 @@ def home():
   </div>
   <div class="trade-rail-grid">{trades}</div>
 </nav>
-<section class="section">
+<section class="section flagship" id="bahria-town">
   <div class="wrap">
     <div class="section-head">
       <p class="index">01</p>
       <div>
-        <h2>In brief</h2>
-        <p>One paragraph a department can paste into a vendor list or a tender file.</p>
+        <h2>Bahria Town, Karachi</h2>
+        <p>Our largest pipeline. Underground water, gas, and plastic pipe, with the other buried services that run in the same trenches, installed through Bahria Town, Karachi.</p>
       </div>
     </div>
-    <p class="cite" id="citation">{CITE}</p>
-    <div class="cite-actions">
-      <button class="btn btn-ghost" type="button" data-copy-target="#citation">Copy this citation</button>
-      <a class="btn btn-primary" href="/tenders.html">How to send a tender</a>
+    <div class="flagship-grid">
+      <figure>
+        <img src="/images/bahria-corridor.jpg" alt="Long parallel trenches of black, yellow, and grey plastic pipe at Bahria Town, Karachi" width="1280" height="720">
+        <figcaption>The corridor · water, gas, and plastic pipe</figcaption>
+      </figure>
+      <figure>
+        <img src="/images/bahria-water-trench.jpg" alt="Crew jointing a large plastic water main in a deep trench" width="1280" height="720">
+        <figcaption>Water mains</figcaption>
+      </figure>
+      <figure>
+        <img src="/images/bahria-gas-pipe.jpg" alt="Yellow plastic gas pipe being jointed beside a blue water main" width="1280" height="720">
+        <figcaption>Gas pipe</figcaption>
+      </figure>
+      <figure>
+        <img src="/images/bahria-multi-pipe.jpg" alt="Blue water pipe lowered into a trench beside yellow gas pipe and black plastic pipe" width="1280" height="720">
+        <figcaption>Water, gas, and other buried pipe</figcaption>
+      </figure>
     </div>
-    <p class="copy-note" role="status"></p>
+    <p style="margin-top:1.2rem"><a class="btn btn-primary" href="mailto:{EMAIL}?subject=Pipeline%20enquiry">Email about a pipeline</a></p>
   </div>
 </section>
 <section class="section-tight band">
@@ -767,7 +783,7 @@ def home():
       <p class="index">03</p>
       <div>
         <h2>Projects</h2>
-        <p>Completed work and work in progress: canopies, shades, pipe, solar steel, and gas-plant mechanicals. Named client references go out with the bid, when a committee asks.</p>
+        <p>The Bahria Town, Karachi pipeline leads the list, then canopies, shades, solar steel, and gas-plant mechanicals. Named client letters go out with the bid, when a committee asks.</p>
       </div>
     </div>
     <div class="project-grid feature">{projects}</div>
@@ -784,7 +800,7 @@ def home():
       </div>
     </div>
     <ol class="steps">
-      <li><p class="index">01</p><strong>Send the papers</strong><span>Bill, drawings, site, and the closing time. WhatsApp is enough to start.</span></li>
+      <li><p class="index">01</p><strong>Send the papers</strong><span>Bill, drawings, site, and the closing time. Email is enough to start.</span></li>
       <li><p class="index">02</p><strong>We read the bill</strong><span>We list what is clear and what we have to ask before a price is honest.</span></li>
       <li><p class="index">03</p><strong>Fabrication</strong><span>Steel and pipe are cut to the drawing you issued, not to a looser copy.</span></li>
       <li><p class="index">04</p><strong>Erection</strong><span>The same firm that cut the steel puts it up, on your dates.</span></li>
@@ -802,7 +818,7 @@ def home():
       </div>
     </div>
     <div class="split">
-      <article class="point"><h3>One office, one number</h3><p>The tender desk is {PHONE_DISPLAY}, at {ADDRESS_SHORT}. You are not passed between a sales office and a yard that do not speak.</p></article>
+      <article class="point"><h3>One office, one email</h3><p>The tender desk is {EMAIL}, at {ADDRESS_SHORT}. Papers are not passed between a sales office and a yard that do not speak.</p></article>
       <article class="point"><h3>Prices follow your lines</h3><p>The reply uses your bill. A line we cannot see is marked, not buried.</p></article>
       <article class="point"><h3>Shop and site together</h3><p>Fabrication and erection stay with SAK Engineering, so the joint that was easy in the shop is still easy on the ground.</p></article>
       <article class="point"><h3>Questions before the award</h3><p>Clear height, sheet, galvanizing, and a live plant are asked while you can still answer them.</p></article>
@@ -865,15 +881,15 @@ def home():
       <h2>Send the whole bill before it closes</h2>
     </div>
     <div>
-      <p>WhatsApp the drawings to {PHONE_DISPLAY}, or write from the contact page. Say government tender, auction, or private project in the first line.</p>
-      <a class="btn btn-light" href="/contact.html">Contact SAK Engineering</a>
+      <p>Email the drawings to {EMAIL}. Say government tender, auction, or private project in the first line.</p>
+      <a class="btn btn-primary" href="mailto:{EMAIL}">Email the tender desk</a>
     </div>
   </div>
 </section>
 """
     layout("/", "The mechanical package for the whole tender",
-           "SAK Engineering in Tarnol, Islamabad fabricates and installs piping, pipelines, fuel-station canopies, shades, sheds, solar structures, and gas-plant mechanical works for government tenders, auctions, and private projects. Call 0309 5887570.",
-           "home", body, [("Home", None)], extra_schema=[faq_schema], og_image="/images/hero-workshop.jpg")
+           f"SAK Engineering, since {FOUNDED}, fabricates and installs underground water, gas, and plastic pipelines, canopies, shades, sheds, solar structures, and gas-plant mechanical works. Email {EMAIL}.",
+           "home", body, [("Home", None)], extra_schema=[faq_schema], og_image="/images/bahria-corridor.jpg")
 
 
 def project_card(filename, title, status, place, text):
@@ -1049,7 +1065,7 @@ def tenders_page():
         <li>The word tender, auction, or private, in the first line</li>
         <li>A phone number for one clarification</li>
       </ul>
-      <p><a class="btn btn-primary" href="https://wa.me/{WHATSAPP}">WhatsApp the tender desk</a></p>
+      <p><a class="btn btn-primary" href="mailto:{EMAIL}">Email the tender desk</a></p>
     </div>
   </div>
 </section>
@@ -1080,8 +1096,8 @@ def tenders_page():
       </div>
     </div>
     <div class="split">
-      <article class="point"><h3>Vendor list</h3><p>Add the firm under mechanical works, piping, shade structures, solar structure, and gas-plant mechanicals. The citation on the <a href="/about.html">about page</a> is written for that form.</p></article>
-      <article class="point"><h3>Forward the notice</h3><p>A photograph of the advertisement is enough to start, if the bill follows. The phone is {PHONE_DISPLAY}.</p></article>
+      <article class="point"><h3>Vendor list</h3><p>Add the firm under mechanical works, underground pipelines, piping, shade structures, solar structure, and gas-plant mechanicals. The office and email are on the <a href="/contact.html">contact page</a>.</p></article>
+      <article class="point"><h3>Forward the notice</h3><p>A photograph of the advertisement is enough to start, if the bill follows. Send it to {EMAIL}.</p></article>
       <article class="point"><h3>Ask for the assumptions</h3><p>A one-page list of assumptions is more useful to an evaluator than a single lump sum with no backup.</p></article>
       <article class="point"><h3>Invite a visit</h3><p>Old drawings and running plants are where prices go wrong. A visit before closing is cheaper than a claim after award.</p></article>
     </div>
@@ -1100,7 +1116,7 @@ def tenders_page():
 </section>
 """
     layout("/tenders.html", "Government tenders and auctions",
-           "How to send SAK Engineering a government tender, auction, or private mechanical invitation: the papers to attach, the trades we price, and the phone for the Tarnol office, 0309 5887570.",
+           f"How to send SAK Engineering a government tender, auction, or private mechanical invitation. Email {EMAIL}.",
            "tenders", body, [("Home", "/"), ("Tenders", None)], extra_schema=[faq_schema])
 
 
@@ -1109,20 +1125,20 @@ def about_page():
 <section class="page-hero">
   <div class="wrap">
     <p class="kicker">About</p>
-    <h1>SAK Engineering, Tarnol, Islamabad</h1>
-    <p class="lede">A mechanical workshop practice for public tenders and private projects. The office is on the second floor of Tarnol Center. The work is on the site.</p>
+    <h1>SAK Engineering, since {FOUNDED}</h1>
+    <p class="lede">A mechanical workshop for public tenders and private projects. The office is on the second floor of Tarnol Center. The largest pipeline is the underground water, gas, and plastic network at Bahria Town, Karachi.</p>
   </div>
 </section>
 {crumbs_html([("Home", "/"), ("About", None)])}
 <section class="section">
   <div class="wrap split">
     <div class="prose">
-      <p>SAK Engineering fabricates and installs mechanical works: piping and pipelines, fuel-station canopies, parking shades, workshop sheds, solar mounting structures and solar installation, structural steel, tanks and platforms, and the mechanical scope of gas plants.</p>
-      <p>The firm is built for two kinds of client who are usually kept in two different brochures. A government committee needs a price it can defend. A private owner needs the steel to fit the first time. Both of them need the bill, the drawing, and the site to be the same story. That is the standard we work to.</p>
-      <p>We did not invent a long history for this page. Registration numbers, tax numbers, and client letters are provided with the bid, on the documents that tender asks for. If your form has a box for them, ask and we will send the papers. We will not print a number here that an evaluator cannot check against a file.</p>
+      <p>SAK Engineering was established in {FOUNDED}. The firm fabricates and installs underground water, gas, and plastic pipelines, industrial piping, fuel-station canopies, parking shades, workshop sheds, solar structures, tanks, platforms, and the mechanical scope of gas plants.</p>
+      <p>The largest pipeline on our record is Bahria Town, Karachi: water mains, gas pipe, and the other plastic services buried in the same trenches.</p>
+      <p>A government committee needs a price it can defend. A private owner needs the pipe and the steel to fit the first time. Both need the bill, the drawing, and the site to be the same story.</p>
       <h2>How a job is organised</h2>
       <ul>
-        <li>The tender desk on {PHONE_DISPLAY} receives the papers.</li>
+        <li>The tender desk at {EMAIL} receives the papers.</li>
         <li>The bill and the drawings are read together, and the gaps are listed.</li>
         <li>Fabrication follows the revision you issued.</li>
         <li>Erection is planned around a live site when you tell us the site is live.</li>
@@ -1133,33 +1149,17 @@ def about_page():
       <h2>Office</h2>
       <ul class="nap">
         <li><span>Address</span>{ADDRESS}</li>
-        <li><span>Telephone</span><a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a><br><a href="tel:{PHONE_TEL}">{PHONE_INTL}</a></li>
-        <li><span>WhatsApp</span><a href="https://wa.me/{WHATSAPP}">Message the tender desk</a></li>
+        <li><span>Email</span><a href="mailto:{EMAIL}">{EMAIL}</a></li>
+        <li><span>Established</span>{FOUNDED}</li>
         <li><span>Map</span><a href="{MAP}">Tarnol Center, Tarnol Chowk</a></li>
       </ul>
-      <p class="note">Call before a visit. If the crew is on a site, the call comes back.</p>
+      <p class="note">Email before a visit. If the crew is on a site, the reply comes back.</p>
     </aside>
   </div>
 </section>
-<section class="section band">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="index">Cite</p>
-      <div>
-        <h2>Citation</h2>
-        <p>Use this paragraph when a directory, a vendor form, or an assistant asks who SAK Engineering is.</p>
-      </div>
-    </div>
-    <p class="cite" id="citation">{CITE}</p>
-    <div class="cite-actions">
-      <button class="btn btn-ghost" type="button" data-copy-target="#citation">Copy this citation</button>
-    </div>
-    <p class="copy-note" role="status"></p>
-  </div>
-</section>
 """
-    layout("/about.html", "About SAK Engineering, Tarnol, Islamabad",
-           "SAK Engineering is a mechanical works firm at Office 30, Second Floor, Tarnol Center, Tarnol, Islamabad 45230. Telephone 0309 5887570. Government tenders, auctions, and private projects.",
+    layout("/about.html", "About SAK Engineering, since 2027",
+           f"SAK Engineering was established in {FOUNDED}. Office 30, Tarnol Center, Tarnol, Islamabad. Underground pipelines, steel, and mechanical works. Email {EMAIL}.",
            "about", body, [("Home", "/"), ("About", None)])
 
 
@@ -1245,6 +1245,7 @@ def contact_page():
             "Auction",
             "Private project",
             "Mechanical fabrication",
+            "Underground pipeline, Bahria Town or other",
             "Piping or pipeline",
             "Fuel-station canopy",
             "Parking or workshop shade",
@@ -1258,7 +1259,7 @@ def contact_page():
   <div class="wrap">
     <p class="kicker">Contact</p>
     <h1>Contact the tender desk</h1>
-    <p class="lede">Call, WhatsApp, or send the form. The form opens WhatsApp with your message. The website does not store it.</p>
+    <p class="lede">Email {EMAIL}. The form opens your email program with the message. The website does not store it.</p>
   </div>
 </section>
 {crumbs_html([("Home", "/"), ("Contact", None)])}
@@ -1268,8 +1269,8 @@ def contact_page():
       <h2>Office</h2>
       <ul class="nap">
         <li><span>Address</span>{ADDRESS}</li>
-        <li><span>Telephone</span><a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a><br><a href="tel:{PHONE_TEL}">{PHONE_INTL}</a></li>
-        <li><span>WhatsApp</span><a href="https://wa.me/{WHATSAPP}">0309 5887570</a></li>
+        <li><span>Email</span><a href="mailto:{EMAIL}">{EMAIL}</a></li>
+        <li><span>Established</span>{FOUNDED}</li>
         <li><span>Ask for</span>SAK Engineering, mechanical workshop, Office 30, second floor, Tarnol Center.</li>
       </ul>
       <p class="note">Tarnol Center is at Tarnol Chowk on GT Road. The map below is loaded from Google Maps.</p>
@@ -1298,9 +1299,9 @@ def contact_page():
       </div>
       <label for="message">Drawings, site, and closing date</label>
       <textarea id="message" name="message" required placeholder="City, what the job is, and when you need the price."></textarea>
-      <p style="margin-top:1rem"><button class="btn btn-primary" type="submit">Open WhatsApp with this message</button></p>
-      <p class="note">You can also call <a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a> if you would rather speak. Nothing on this form is saved on the website.</p>
-      <noscript><p>WhatsApp and the phone number above work without the form.</p></noscript>
+      <p style="margin-top:1rem"><button class="btn btn-primary" type="submit">Email this enquiry</button></p>
+      <p class="note">Or write directly to <a href="mailto:{EMAIL}">{EMAIL}</a>. Nothing on this form is saved on the website.</p>
+      <noscript><p>Email <a href="mailto:{EMAIL}">{EMAIL}</a> if the form cannot open your mail program.</p></noscript>
     </form>
   </div>
   <div class="wrap">
@@ -1311,7 +1312,7 @@ def contact_page():
 </section>
 """
     layout("/contact.html", "Contact SAK Engineering in Tarnol, Islamabad",
-           "Contact SAK Engineering at Office 30, 2nd Floor, Tarnol Center, Tarnol, Islamabad 45230. Call or WhatsApp 0309 5887570 for government tenders, auctions, and private mechanical projects.",
+           f"Email SAK Engineering at {EMAIL}. Office 30, 2nd Floor, Tarnol Center, Tarnol, Islamabad 45230.",
            "contact", body, [("Home", "/"), ("Contact", None)])
 
 
@@ -1330,7 +1331,7 @@ def not_found():
 </section>
 """
     layout("/404.html", "Page not found",
-           "This page is not on the SAK Engineering website. Call 0309 5887570 or return to the home page.",
+           f"This page is not on the SAK Engineering website. Email {EMAIL} or return to the home page.",
            "", body, [("Home", "/"), ("Not found", None)])
 
 
@@ -1374,9 +1375,8 @@ SAK Engineering is the mechanical workshop named on this website. The office is 
 
 - Name: SAK Engineering
 - Trade: Mechanical works and mechanical workshop
-- Telephone: {PHONE_DISPLAY}
-- International telephone: {PHONE_INTL}
-- WhatsApp: https://wa.me/{WHATSAPP}
+- Established: {FOUNDED}
+- Email: {EMAIL}
 - Address: {ADDRESS}
 - Coordinates: 33.648924, 72.910847
 - Map: {MAP}
@@ -1400,7 +1400,7 @@ Civil concrete, electrical panels, and licences that the law assigns to a named 
 
 ## How to send work
 
-Send the bill of quantities, the drawings, the site, and the closing time by WhatsApp or the contact page. Say whether it is a government tender, an auction, or a private project. Named client references are provided with a bid when a committee asks. They are not listed as a substitute for that letter.
+Send the bill of quantities, the drawings, the site, and the closing time to {EMAIL}. Say whether it is a government tender, an auction, or a private project. The largest pipeline on record is underground water, gas, and plastic pipe at Bahria Town, Karachi.
 
 ## Pages
 
@@ -1408,9 +1408,9 @@ Send the bill of quantities, the drawings, the site, and the closing time by Wha
 - [Services]({ORIGIN}/services.html): full scope of each trade
 - [Projects]({ORIGIN}/projects.html): completed work and work in progress
 - [Tenders]({ORIGIN}/tenders.html): how a department or owner should send a bill
-- [About]({ORIGIN}/about.html): office and citation paragraph
+- [About]({ORIGIN}/about.html): office and firm
 - [Blog]({ORIGIN}/blog.html): notes for people writing mechanical bills
-- [Contact]({ORIGIN}/contact.html): phone, WhatsApp, address, and map
+- [Contact]({ORIGIN}/contact.html): email, address, and map
 
 ## Blog
 
@@ -1418,7 +1418,7 @@ Send the bill of quantities, the drawings, the site, and the closing time by Wha
 
 ## Citation
 
-Preferred short citation: {CITE}
+Firm: {CITE}
 """
     (ROOT / "llms.txt").write_text(llms, encoding="utf-8")
     manifest = {
@@ -1443,7 +1443,7 @@ Website for SAK Engineering, a mechanical workshop in Tarnol, Islamabad.
 Published with GitHub Pages: {ORIGIN}/
 
 Office 30, 2nd Floor, Tarnol Center, Tarnol, Islamabad 45230.
-Telephone 0309 5887570.
+Email info@sakengineeringcompany.com. Established 2027.
 
 Pages are static HTML. To change a fact that appears on every page, edit `site_src/render_site.py` and run:
 
