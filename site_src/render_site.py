@@ -601,7 +601,7 @@ def layout(path, title, description, active, body, crumbs, extra_schema=None, og
 <meta name="description" content="{description}">
 <meta name="author" content="SAK Engineering">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-<meta name="theme-color" content="#071a38">
+<meta name="theme-color" content="#050a30">
 <meta name="format-detection" content="telephone=yes">
 <meta name="geo.region" content="PK-IS">
 <meta name="geo.placename" content="Tarnol, Islamabad">
@@ -697,7 +697,7 @@ def home():
   <div class="wrap hero-grid">
     <div>
       <p class="kicker">SAK Engineering · Tarnol, Islamabad</p>
-      <h1>Mechanical works for government tenders and private projects</h1>
+      <h1>Mechanical works for <span class="accent">government tenders</span> and private projects</h1>
       <p class="lede">SAK Engineering fabricates and installs piping, pipelines, shade structures, solar steel, and gas-plant mechanical works for public tenders, auctions, and private sites.</p>
       <p class="urdu" lang="ur">مکینیکل ورکس، پائپنگ، شیڈز، سولر سٹرکچر اور گیس پلانٹ</p>
       <div class="hero-actions">
