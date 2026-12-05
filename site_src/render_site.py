@@ -689,13 +689,17 @@ def home():
             "Solar", "Gas plants", "Public works", "Workshops and yards",
         ]
     )
+    trades = "\n".join(
+        f'<a href="/services.html#{s["id"]}"><span>{s["num"]}</span>{s["name"]}</a>'
+        for s in SERVICES
+    )
     body = f"""
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
       <p class="kicker">SAK Engineering · Tarnol, Islamabad</p>
-      <h1>Mechanical works for <span class="accent">government tenders</span> and private projects</h1>
-      <p class="lede">SAK Engineering fabricates and installs piping, pipelines, shade structures, solar steel, and gas-plant mechanical works for public tenders, auctions, and private sites.</p>
+      <h1>The mechanical package for <span class="accent">the whole tender</span></h1>
+      <p class="lede">One workshop fabricates and erects piping, fuel canopies, shades, sheds, solar structures, and gas-plant steel. Government tenders, auctions, and private sites come to the same desk.</p>
       <p class="urdu" lang="ur">مکینیکل ورکس، پائپنگ، شیڈز، سولر سٹرکچر اور گیس پلانٹ</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="/contact.html">Send a tender</a>
@@ -704,17 +708,23 @@ def home():
       <div class="hero-spec">
         <div><span>Office</span><strong>Office 30, Tarnol</strong></div>
         <div><span>Telephone</span><strong><a href="tel:{PHONE_TEL}" style="color:inherit">{PHONE_DISPLAY}</a></strong></div>
-        <div><span>Trades</span><strong>Pipe, steel, solar</strong></div>
+        <div><span>Buyers</span><strong>Tender, auction, private</strong></div>
       </div>
     </div>
     <figure class="hero-frame">
       <span class="corner tl" aria-hidden="true"></span>
       <span class="corner br" aria-hidden="true"></span>
       <img src="/images/hero-workshop.jpg" alt="Pipe spools and structural steel laid out on a fabrication floor" width="1280" height="720">
-      <figcaption><span>01 · Fabrication</span><span>Islamabad workshop practice</span></figcaption>
+      <figcaption><span>01 · Fabrication</span><span>Islamabad workshop</span></figcaption>
     </figure>
   </div>
 </section>
+<nav class="trade-rail" aria-label="Eight trades">
+  <div class="wrap trade-rail-head">
+    <p>Eight trades. Shop and site from one desk.</p>
+  </div>
+  <div class="trade-rail-grid">{trades}</div>
+</nav>
 <section class="section">
   <div class="wrap">
     <div class="section-head">
@@ -742,8 +752,8 @@ def home():
     <div class="section-head">
       <p class="index">02</p>
       <div>
-        <h2>Services</h2>
-        <p>Eight lines of work. Each one can stand in a bill of quantities, or sit inside a larger tender. Tanks, sheds, and erection sit with the pipe, the canopy, and the solar steel, because those are the lines that get left off a bill and then delay the job.</p>
+        <h2>The full mechanical bill</h2>
+        <p>Eight lines of work. Each one can stand alone in a bill of quantities, or sit inside a larger tender. The lines other workshops leave off — tanks, sheds, platforms, erection — are priced here, so the job is not waiting on a second contractor.</p>
       </div>
     </div>
     <div class="service-grid">
@@ -760,7 +770,7 @@ def home():
         <p>Completed work and work in progress: canopies, shades, pipe, solar steel, and gas-plant mechanicals. Named client references go out with the bid, when a committee asks.</p>
       </div>
     </div>
-    <div class="project-grid">{projects}</div>
+    <div class="project-grid feature">{projects}</div>
     <p style="margin-top:1.1rem"><a class="btn btn-ghost" href="/projects.html">All projects</a></p>
   </div>
 </section>
@@ -787,8 +797,8 @@ def home():
     <div class="section-head">
       <p class="index">05</p>
       <div>
-        <h2>Why a committee can shortlist a workshop</h2>
-        <p>Trust is a file that matches the site. These are the habits we keep so your evaluation is easier.</p>
+        <h2>Why the shortlist starts here</h2>
+        <p>A large bill needs one firm that can read it, fabricate it, and stand it up. These are the habits that make that evaluation easier.</p>
       </div>
     </div>
     <div class="split">
@@ -852,7 +862,7 @@ def home():
   <div class="wrap cta-band">
     <div>
       <p class="kicker">Tender desk</p>
-      <h2>Send the bill before the closing date</h2>
+      <h2>Send the whole bill before it closes</h2>
     </div>
     <div>
       <p>WhatsApp the drawings to {PHONE_DISPLAY}, or write from the contact page. Say government tender, auction, or private project in the first line.</p>
@@ -861,7 +871,7 @@ def home():
   </div>
 </section>
 """
-    layout("/", "Mechanical works for government tenders and private projects",
+    layout("/", "The mechanical package for the whole tender",
            "SAK Engineering in Tarnol, Islamabad fabricates and installs piping, pipelines, fuel-station canopies, shades, sheds, solar structures, and gas-plant mechanical works for government tenders, auctions, and private projects. Call 0309 5887570.",
            "home", body, [("Home", None)], extra_schema=[faq_schema], og_image="/images/hero-workshop.jpg")
 
