@@ -2,19 +2,19 @@
   "name": "SAK Engineering",
   "short_name": "SAK",
   "description": "Mechanical works for government tenders and private projects. Tarnol, Islamabad.",
-  "start_url": "/",
+  "start_url": "./",
   "display": "browser",
   "background_color": "#f3f0e8",
   "theme_color": "#071a38",
   "lang": "en",
   "icons": [
     {
-      "src": "/images/favicon.png",
+      "src": "images/favicon.png",
       "sizes": "64x64",
       "type": "image/png"
     },
     {
-      "src": "/images/apple-touch-icon.png",
+      "src": "images/apple-touch-icon.png",
       "sizes": "512x512",
       "type": "image/png"
     }

@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>/</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>/services.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>/projects.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>/tenders.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>/about.html</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.7</priority></url>
-  <url><loc>/blog.html</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>/contact.html</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.8</priority></url>
-  <url><loc>/blog/what-to-send-with-a-mechanical-tender.html</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>/blog/steel-inside-a-petrol-pump-canopy.html</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>/blog/solar-mounting-structures-before-the-panels.html</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>/blog/piping-checks-before-a-line-is-complete.html</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>/blog/mechanical-scope-of-a-gas-plant.html</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>/blog/parking-shades-and-workshop-sheds.html</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://sakengineering.github.io/SAK-Engineering/</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://sakengineering.github.io/SAK-Engineering/services.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://sakengineering.github.io/SAK-Engineering/projects.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://sakengineering.github.io/SAK-Engineering/tenders.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://sakengineering.github.io/SAK-Engineering/about.html</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sakengineering.github.io/SAK-Engineering/blog.html</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sakengineering.github.io/SAK-Engineering/contact.html</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sakengineering.github.io/SAK-Engineering/blog/what-to-send-with-a-mechanical-tender.html</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://sakengineering.github.io/SAK-Engineering/blog/steel-inside-a-petrol-pump-canopy.html</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://sakengineering.github.io/SAK-Engineering/blog/solar-mounting-structures-before-the-panels.html</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://sakengineering.github.io/SAK-Engineering/blog/piping-checks-before-a-line-is-complete.html</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://sakengineering.github.io/SAK-Engineering/blog/mechanical-scope-of-a-gas-plant.html</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://sakengineering.github.io/SAK-Engineering/blog/parking-shades-and-workshop-sheds.html</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
 </urlset>

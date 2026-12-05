@@ -2,9 +2,11 @@
 """Build the static SAK Engineering site from one set of facts."""
 
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+ORIGIN = "https://sakengineering.github.io/SAK-Engineering"
 
 PHONE_DISPLAY = "0309 5887570"
 PHONE_INTL = "+92 309 5887570"
@@ -21,6 +23,50 @@ CITE = (
 )
 MAP = "https://www.google.com/maps/search/?api=1&query=33.648924,72.910847"
 MAP_EMBED = "https://maps.google.com/maps?q=33.648924,72.910847&z=16&output=embed"
+ORG_ID = ORIGIN + "/#sak-engineering"
+
+
+def abs_url(url):
+    if url.startswith(("http://", "https://", "tel:", "mailto:")):
+        return url
+    fragment = ""
+    if "#" in url:
+        url, fragment = url.split("#", 1)
+        fragment = "#" + fragment
+    if url in ("", "/"):
+        return ORIGIN + "/" + fragment
+    if not url.startswith("/"):
+        url = "/" + url
+    return ORIGIN + url + fragment
+
+
+def rel_url(page_path, url):
+    if url.startswith(("http://", "https://", "tel:", "mailto:", "//")):
+        return url
+    fragment = ""
+    query = ""
+    if "#" in url:
+        url, fragment = url.split("#", 1)
+        fragment = "#" + fragment
+    if "?" in url:
+        url, query = url.split("?", 1)
+        query = "?" + query
+    if url.startswith("/"):
+        url = url[1:]
+    if url == "":
+        url = "index.html"
+    depth = 0 if page_path in ("/", "/index.html") else page_path.strip("/").count("/")
+    return ("../" * depth) + url + query + fragment
+
+
+def rewrite_root_urls(html, page_path):
+    def repl(match):
+        attr, url = match.group(1), match.group(2)
+        if url.startswith("/") and not url.startswith("//"):
+            return f'{attr}="{rel_url(page_path, url)}"'
+        return match.group(0)
+
+    return re.sub(r'\b(href|src)="([^"]*)"', repl, html)
 
 NAV = [
     ("Home", "/", "home"),
@@ -365,20 +411,21 @@ def organization():
                 "@type": "Service",
                 "name": service["name"],
                 "description": service["lead"],
-                "url": f"/services.html#{service['id']}",
-                "provider": {"@id": "/#sak-engineering"},
+                "url": abs_url(f"/services.html#{service['id']}"),
+                "provider": {"@id": ORG_ID},
                 "areaServed": "Pakistan",
             },
         })
     return {
         "@type": ["LocalBusiness", "ProfessionalService"],
-        "@id": "/#sak-engineering",
+        "@id": ORG_ID,
         "name": "SAK Engineering",
+        "url": ORIGIN + "/",
         "alternateName": ["SAK Engineering Mechanical Workshop", "SAK Mechanical Works"],
         "description": CITE,
         "telephone": PHONE_TEL,
-        "image": "/images/logo.png",
-        "logo": "/images/logo.png",
+        "image": abs_url("/images/logo.png"),
+        "logo": abs_url("/images/logo.png"),
         "slogan": "Mechanical works for government tenders and private projects",
         "address": {
             "@type": "PostalAddress",
@@ -417,26 +464,28 @@ def schema(page_path, title, description, crumbs, extra=None):
     for i, (name, href) in enumerate(crumbs, start=1):
         item = {"@type": "ListItem", "position": i, "name": name}
         if href:
-            item["item"] = href
+            item["item"] = abs_url(href)
         crumbs_items.append(item)
+    page_url = abs_url(page_path)
     graph = [
         organization(),
         {
             "@type": "WebSite",
-            "@id": "/#website",
+            "@id": ORIGIN + "/#website",
+            "url": ORIGIN + "/",
             "name": "SAK Engineering",
             "description": CITE,
-            "publisher": {"@id": "/#sak-engineering"},
+            "publisher": {"@id": ORG_ID},
             "inLanguage": "en",
         },
         {
             "@type": "WebPage",
-            "@id": page_path,
-            "url": page_path,
+            "@id": page_url,
+            "url": page_url,
             "name": title,
             "description": description,
-            "isPartOf": {"@id": "/#website"},
-            "about": {"@id": "/#sak-engineering"},
+            "isPartOf": {"@id": ORIGIN + "/#website"},
+            "about": {"@id": ORG_ID},
             "inLanguage": "en",
         },
         {
@@ -539,7 +588,10 @@ def crumbs_html(crumbs):
 
 def layout(path, title, description, active, body, crumbs, extra_schema=None, og_image="/images/canopy-petrol.jpg"):
     full_title = title if title.startswith("SAK") else f"{title} · SAK Engineering"
-    ld = schema(path if path != "/index.html" else "/", title, description, crumbs, extra_schema)
+    page_path = "/" if path in ("/", "/index.html") else path
+    ld = schema(page_path, title, description, crumbs, extra_schema)
+    canonical = abs_url(page_path)
+    image = abs_url(og_image)
     doc = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -560,18 +612,19 @@ def layout(path, title, description, active, body, crumbs, extra_schema=None, og
 <meta name="DC.subject" content="mechanical works, piping, pipelines, petrol pump canopies, parking shades, solar structures, gas plants, government tenders, Islamabad">
 <meta name="DC.coverage" content="Islamabad, Pakistan">
 <meta name="DC.description" content="{description}">
-<link rel="canonical" href="{path if path != '/index.html' else '/'}">
-<link rel="alternate" type="text/plain" href="/llms.txt" title="SAK Engineering firm summary for citation">
+<link rel="canonical" href="{canonical}">
+<link rel="alternate" type="text/plain" href="{abs_url('/llms.txt')}" title="SAK Engineering firm summary for citation">
 <meta property="og:site_name" content="SAK Engineering">
 <meta property="og:locale" content="en_PK">
+<meta property="og:url" content="{canonical}">
 <meta property="og:title" content="{full_title}">
 <meta property="og:description" content="{description}">
-<meta property="og:image" content="{og_image}">
+<meta property="og:image" content="{image}">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{full_title}">
 <meta name="twitter:description" content="{description}">
-<meta name="twitter:image" content="{og_image}">
+<meta name="twitter:image" content="{image}">
 <link rel="icon" href="/images/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
@@ -591,7 +644,7 @@ def layout(path, title, description, active, body, crumbs, extra_schema=None, og
     if path in ("/", "/index.html"):
         out = ROOT / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(doc, encoding="utf-8")
+    out.write_text(rewrite_root_urls(doc, page_path), encoding="utf-8")
     print("wrote", out.relative_to(ROOT))
 
 
@@ -1136,10 +1189,10 @@ def blog_posts():
             "datePublished": post["date"],
             "dateModified": post["date"],
             "inLanguage": "en",
-            "author": {"@id": "/#sak-engineering"},
-            "publisher": {"@id": "/#sak-engineering"},
-            "mainEntityOfPage": f"/blog/{post['slug']}.html",
-            "image": "/images/canopy-petrol.jpg",
+            "author": {"@id": ORG_ID},
+            "publisher": {"@id": ORG_ID},
+            "mainEntityOfPage": abs_url(f"/blog/{post['slug']}.html"),
+            "image": abs_url("/images/canopy-petrol.jpg"),
         }
         body = f"""
 <section class="page-hero article-hero">
@@ -1288,20 +1341,20 @@ def write_aux():
     urls = []
     for loc, freq, priority in pages:
         urls.append(
-            f"  <url><loc>{loc}</loc><lastmod>2026-12-05</lastmod><changefreq>{freq}</changefreq><priority>{priority}</priority></url>"
+            f"  <url><loc>{abs_url(loc)}</loc><lastmod>2026-12-05</lastmod><changefreq>{freq}</changefreq><priority>{priority}</priority></url>"
         )
     sitemap = """<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 """ + "\n".join(urls) + "\n</urlset>\n"
     (ROOT / "sitemap.xml").write_text(sitemap, encoding="utf-8")
     (ROOT / "robots.txt").write_text(
-        "User-agent: *\nAllow: /\n\nSitemap: /sitemap.xml\n", encoding="utf-8"
+        f"User-agent: *\nAllow: /\n\nSitemap: {ORIGIN}/sitemap.xml\n", encoding="utf-8"
     )
     service_lines = "\n".join(
-        f"- [{s['name']}](/services.html#{s['id']}): {s['card']}" for s in SERVICES
+        f"- [{s['name']}]({abs_url('/services.html#' + s['id'])}): {s['card']}" for s in SERVICES
     )
     post_lines = "\n".join(
-        f"- [{p['title']}](/blog/{p['slug']}.html): {p['excerpt']}" for p in sorted(POSTS, key=lambda x: x["date"], reverse=True)
+        f"- [{p['title']}]({abs_url('/blog/' + p['slug'] + '.html')}): {p['excerpt']}" for p in sorted(POSTS, key=lambda x: x["date"], reverse=True)
     )
     llms = f"""# SAK Engineering
 
@@ -1343,13 +1396,13 @@ Send the bill of quantities, the drawings, the site, and the closing time by Wha
 
 ## Pages
 
-- [Home](/): firm summary, services, projects, and questions
-- [Services](/services.html): full scope of each trade
-- [Projects](/projects.html): completed work and work in progress
-- [Tenders](/tenders.html): how a department or owner should send a bill
-- [About](/about.html): office and citation paragraph
-- [Blog](/blog.html): notes for people writing mechanical bills
-- [Contact](/contact.html): phone, WhatsApp, address, and map
+- [Home]({ORIGIN}/): firm summary, services, projects, and questions
+- [Services]({ORIGIN}/services.html): full scope of each trade
+- [Projects]({ORIGIN}/projects.html): completed work and work in progress
+- [Tenders]({ORIGIN}/tenders.html): how a department or owner should send a bill
+- [About]({ORIGIN}/about.html): office and citation paragraph
+- [Blog]({ORIGIN}/blog.html): notes for people writing mechanical bills
+- [Contact]({ORIGIN}/contact.html): phone, WhatsApp, address, and map
 
 ## Blog
 
@@ -1364,20 +1417,22 @@ Preferred short citation: {CITE}
         "name": "SAK Engineering",
         "short_name": "SAK",
         "description": "Mechanical works for government tenders and private projects. Tarnol, Islamabad.",
-        "start_url": "/",
+        "start_url": "./",
         "display": "browser",
         "background_color": "#f3f0e8",
         "theme_color": "#071a38",
         "lang": "en",
         "icons": [
-            {"src": "/images/favicon.png", "sizes": "64x64", "type": "image/png"},
-            {"src": "/images/apple-touch-icon.png", "sizes": "512x512", "type": "image/png"},
+            {"src": "images/favicon.png", "sizes": "64x64", "type": "image/png"},
+            {"src": "images/apple-touch-icon.png", "sizes": "512x512", "type": "image/png"},
         ],
     }
     (ROOT / "site.webmanifest").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
-    readme = """# SAK Engineering
+    readme = f"""# SAK Engineering
 
 Website for SAK Engineering, a mechanical workshop in Tarnol, Islamabad.
+
+Published with GitHub Pages: {ORIGIN}/
 
 Office 30, 2nd Floor, Tarnol Center, Tarnol, Islamabad 45230.
 Telephone 0309 5887570.

@@ -2,6 +2,8 @@
 
 Website for SAK Engineering, a mechanical workshop in Tarnol, Islamabad.
 
+Published with GitHub Pages: https://sakengineering.github.io/SAK-Engineering/
+
 Office 30, 2nd Floor, Tarnol Center, Tarnol, Islamabad 45230.
 Telephone 0309 5887570.
 
