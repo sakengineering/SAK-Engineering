@@ -16,11 +16,12 @@ FOUNDED = "2017"
 ADDRESS = "Office #30, 2nd Floor, Tarnol Center, GT Road, Tarnol Chowk, Tarnol, Islamabad, 45230, Pakistan"
 ADDRESS_SHORT = "Office #30, 2nd Floor, Tarnol Center, Tarnol, Islamabad, 45230"
 CITE = (
-    "SAK Engineering, established in 2017, is a mechanical works firm at Office 30, Second Floor, "
+    "SAK Engineering, established in 2017, is a works and supply firm at Office 30, Second Floor, "
     "Tarnol Center, Tarnol, Islamabad 45230, Pakistan. The firm fabricates and installs underground "
-    "water, gas, and plastic pipelines, industrial piping, fuel-station canopies, shades, sheds, "
-    "solar structures, tanks, platforms, and gas-plant mechanical works for government tenders, "
-    "auctions, and private projects. Email info@sakengineeringcompany.com."
+    "water, gas, and plastic pipelines, carries out the civil line works with them, and fills general "
+    "orders by import or by arrangement inside Pakistan. The same desk prices industrial piping, "
+    "fuel-station canopies, shades, sheds, solar structures, tanks, platforms, and gas-plant mechanical "
+    "works for government tenders, auctions, and private projects. Email info@sakengineeringcompany.com."
 )
 MAP = "https://www.google.com/maps/search/?api=1&query=33.648924,72.910847"
 MAP_EMBED = "https://maps.google.com/maps?q=33.648924,72.910847&z=16&output=embed"
@@ -117,8 +118,44 @@ SERVICES = [
         ],
     },
     {
-        "id": "canopies",
+        "id": "civil",
         "num": "03",
+        "name": "Civil line works",
+        "card": "The ground works on a buried line: trench, bedding, backfill, chambers, and the road put back.",
+        "lead": "A pipeline is not finished when the pipe arrives. Civil line works are the trench, the bed the pipe sits on, the backfill, the chambers, and the surface put back where the line crosses a road.",
+        "image": "/images/bahria-water-trench.jpg",
+        "alt": "Deep open trench with plastic water pipe, excavator, and crew during underground line works",
+        "caption": "Trench for a buried line",
+        "points": [
+            "Excavation and trenching to the line and depth on the drawing",
+            "Bedding and pipe surround before the line is covered",
+            "Backfill and compaction along the run",
+            "Valve chambers, manholes, and thrust blocks where the drawing shows them",
+            "Road cutting and reinstatement where the line crosses a road",
+            "The civil line that travels with the underground pipe, as on the Bahria Town, Karachi pipeline",
+        ],
+    },
+    {
+        "id": "supply",
+        "num": "04",
+        "name": "General order supply",
+        "card": "If the bill needs it, we arrange it. Import when it must come from outside, and arrange it inside Pakistan when it is already here.",
+        "lead": "A general order is a list, not a catalogue we pretend is infinite. Send the item, the specification, the quantity, and where in Pakistan it must arrive. We import what is not available here, and we buy and arrange what is.",
+        "image": "/images/fab-yard.jpg",
+        "alt": "Steel sections laid out in the yard, ready to be sent on to a site",
+        "caption": "Materials arranged for a job",
+        "points": [
+            "Pipe, fittings, valves, flanges, and gaskets",
+            "Steel sections, plate, sheet, and fasteners",
+            "Pumps and other plant items the bill names",
+            "Import when the item has to come from outside Pakistan",
+            "Purchase and arrangement inside the country when it is available here",
+            "Delivery to the site, the store, or the office you name",
+        ],
+    },
+    {
+        "id": "canopies",
+        "num": "05",
         "name": "Fuel-station canopies",
         "card": "Forecourt canopies for petrol pumps: columns, roof steel, fascia, gutters, and the points the lights hang from.",
         "lead": "A petrol-pump canopy is a roof, a drainage line, and a fascia that has to stay straight. We build it to the structural drawing, not to a lighter guess.",
@@ -136,7 +173,7 @@ SERVICES = [
     },
     {
         "id": "shades",
-        "num": "04",
+        "num": "06",
         "name": "Parking and workshop shades",
         "card": "Parking shades, workshop bays, lean-tos, and covered yards for offices, pumps, and private sites.",
         "lead": "A shade is judged by the vehicle that has to park under it and by where the rain falls. Bay width, clear height, and the sheet are the price.",
@@ -154,7 +191,7 @@ SERVICES = [
     },
     {
         "id": "solar",
-        "num": "05",
+        "num": "07",
         "name": "Solar structures and installation",
         "card": "Rooftop and ground-mount steel, galvanized when the tender says so, plus module installation.",
         "lead": "The panels stay straight only if the steel under them is straight. We fabricate the mounting structure and install the modules for roof and ground jobs.",
@@ -172,7 +209,7 @@ SERVICES = [
     },
     {
         "id": "gas",
-        "num": "06",
+        "num": "08",
         "name": "Gas-plant mechanical works",
         "card": "Manifolds, skids, supports, platforms, and installation around gas plants, to the owner’s specification and the approvals the tender names.",
         "lead": "Gas-plant work that belongs in a workshop price is steel, pipe, supports, skids, and platforms. Licences and authority approvals stay with the party the tender names.",
@@ -190,7 +227,7 @@ SERVICES = [
     },
     {
         "id": "sheds",
-        "num": "07",
+        "num": "09",
         "name": "Sheds and structural steel",
         "card": "Portal frames, trusses, industrial sheds, mezzanines, and stair steel for workshops and stores.",
         "lead": "A shed is a building, not a shade with walls added later. Clear height, the door opening, and the frame are priced from the drawing.",
@@ -208,7 +245,7 @@ SERVICES = [
     },
     {
         "id": "tanks",
-        "num": "08",
+        "num": "10",
         "name": "Tanks, platforms, and erection",
         "card": "Storage tanks within transport size, site-welded tanks when the tender says so, access steel, and erection through handover.",
         "lead": "Tanks, platforms, and the last erection visit are where a mechanical job is either finished or left for someone else to complete. We price them as their own lines.",
@@ -433,7 +470,7 @@ def organization():
         "telephone": PHONE_TEL,
         "image": abs_url("/images/logo.png"),
         "logo": abs_url("/images/logo.png"),
-        "slogan": "Mechanical works for government tenders and private projects",
+        "slogan": "Works and supply for government tenders and private projects",
         "address": {
             "@type": "PostalAddress",
             "streetAddress": "Office #30, 2nd Floor, Tarnol Center, GT Road, Tarnol Chowk, Tarnol",
@@ -549,7 +586,7 @@ def footer():
   <div class="wrap footer-grid">
     <div class="footer-brand">
       <img src="/images/logo.png" alt="" width="560" height="354">
-      <p>Mechanical works since {FOUNDED}. Underground pipelines, steel, and site erection from the Tarnol office. Write to <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
+      <p>Works and supply since {FOUNDED}. Mechanical, civil line, and general order, from the Tarnol office. Write to <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
     </div>
     <div>
       <h2>Visit</h2>
@@ -613,7 +650,7 @@ def layout(path, title, description, active, body, crumbs, extra_schema=None, og
 <meta name="ICBM" content="33.648924, 72.910847">
 <meta name="DC.title" content="{title}">
 <meta name="DC.creator" content="SAK Engineering">
-<meta name="DC.subject" content="mechanical works, piping, pipelines, petrol pump canopies, parking shades, solar structures, gas plants, government tenders, Islamabad">
+<meta name="DC.subject" content="mechanical works, civil line works, general order supply, piping, pipelines, petrol pump canopies, parking shades, solar structures, gas plants, government tenders, Islamabad">
 <meta name="DC.coverage" content="Islamabad, Pakistan">
 <meta name="DC.description" content="{description}">
 <link rel="canonical" href="{canonical}">
@@ -671,8 +708,10 @@ def home():
         ("Who is SAK Engineering?", CITE),
         ("Since when?", f"SAK Engineering was established in {FOUNDED}. The office is in Tarnol, Islamabad."),
         ("Where is the office?", f"The office is {ADDRESS}. Ask for the mechanical workshop at reception. Write to {EMAIL} before you travel."),
-        ("What was the largest pipeline?", "Underground water, gas, and plastic pipe, with the other buried services in the same trenches, at Bahria Town, Karachi."),
-        ("Do you take government tenders and private work?", f"Yes. Government tenders, auctions, and private projects are the same workshop. Email the bill of quantities and the drawings to {EMAIL}, and say which of the three it is, and the closing time."),
+        ("What was the largest pipeline?", "Underground water, gas, and plastic pipe, with the other buried services in the same trenches, at Bahria Town, Karachi. The civil line works travelled with that pipe."),
+        ("Do you do civil works?", "Yes, as civil line works: excavation, bedding, backfill, chambers, and road reinstatement on the buried line. Send the drawing and the bill with the pipeline enquiry."),
+        ("Can you supply and import materials?", f"Yes. A general order is a list. Email the item, the specification, the quantity, and the place in Pakistan it must reach. We import what is not available here and arrange what is. Write to {EMAIL}."),
+        ("Do you take government tenders and private work?", f"Yes. Government tenders, auctions, private projects, and general orders are the same desk. Email the bill or the list to {EMAIL}, and say which it is, and the closing time."),
     ]
     faq_html = "\n".join(
         f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in faq
@@ -688,8 +727,8 @@ def home():
     posts = "\n".join(post_card(p) for p in sorted(POSTS, key=lambda x: x["date"], reverse=True)[:3])
     chips = "".join(
         f"<li>{label}</li>" for label in [
-            "Government tenders", "Auctions", "Private industry", "Fuel stations",
-            "Solar", "Gas plants", "Public works", "Workshops and yards",
+            "Government tenders", "Auctions", "Private industry", "Civil line works",
+            "General order supply", "Fuel stations", "Solar", "Gas plants", "Public works",
         ]
     )
     trades = "\n".join(
@@ -702,8 +741,8 @@ def home():
     <div>
       <p class="kicker">SAK Engineering · Since {FOUNDED}</p>
       <h1>The mechanical package for <span class="accent">the whole tender</span></h1>
-      <p class="lede">Since {FOUNDED}, one workshop fabricates and erects underground pipelines, fuel canopies, shades, sheds, solar structures, and gas-plant steel. Government tenders, auctions, and private sites come to the same desk.</p>
-      <p class="urdu" lang="ur">مکینیکل ورکس، پائپنگ، شیڈز، سولر سٹرکچر اور گیس پلانٹ</p>
+      <p class="lede">Since {FOUNDED}, one desk takes the mechanical works, the civil line, and the general order. We fabricate and erect, we open and reinstate the trench, and when the bill needs a material we import it or arrange it inside Pakistan.</p>
+      <p class="urdu" lang="ur">مکینیکل ورکس، سول لائن ورکس، اور جنرل آرڈر سپلائی</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="/contact.html">Send a tender</a>
         <a class="btn btn-light" href="/projects.html">See the work</a>
@@ -722,9 +761,9 @@ def home():
     </figure>
   </div>
 </section>
-<nav class="trade-rail" aria-label="Eight trades">
+<nav class="trade-rail" aria-label="Ten lines of work">
   <div class="wrap trade-rail-head">
-    <p>Eight trades. Shop and site from one desk.</p>
+    <p>Ten lines. Works, civil, and supply from one desk.</p>
   </div>
   <div class="trade-rail-grid">{trades}</div>
 </nav>
@@ -758,6 +797,49 @@ def home():
     <p style="margin-top:1.2rem"><a class="btn btn-primary" href="mailto:{EMAIL}?subject=Pipeline%20enquiry">Email about a pipeline</a></p>
   </div>
 </section>
+<section class="section" id="civil-and-supply">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="index">02</p>
+      <div>
+        <h2>Civil line and general order</h2>
+        <p>A complete invitation is more than the steel. The ground has to be opened and put back, and the materials have to arrive. Both are priced here, with the mechanical bill.</p>
+      </div>
+    </div>
+    <div class="offer-grid">
+      <article class="offer">
+        <img src="/images/bahria-water-trench.jpg" alt="Open trench and crew laying a large plastic water main" width="1280" height="720">
+        <div>
+          <p class="index">03</p>
+          <h3>Civil line works</h3>
+          <p>Excavation, bedding, backfill, chambers, and the road put back where a buried line crosses it. This is the civil scope that travelled with the Bahria Town, Karachi pipeline.</p>
+          <ul class="checklist">
+            <li>Trench to the line and depth on the drawing</li>
+            <li>Bedding, surround, and compaction</li>
+            <li>Chambers, manholes, and thrust blocks</li>
+            <li>Road cutting and reinstatement</li>
+          </ul>
+          <a class="more" href="/services.html#civil">Read the civil scope</a>
+        </div>
+      </article>
+      <article class="offer">
+        <img src="/images/fab-yard.jpg" alt="Steel sections set out in the yard before delivery to site" width="1280" height="720">
+        <div>
+          <p class="index">04</p>
+          <h3>General order supply</h3>
+          <p>If the work needs it, we arrange it. Import when the item has to come from outside Pakistan. Buy it and deliver it inside the country when it is already here.</p>
+          <ul class="checklist">
+            <li>Pipe, fittings, valves, and steel</li>
+            <li>Sheet, fasteners, pumps, and plant items</li>
+            <li>Import, or arrangement inside Pakistan</li>
+            <li>Delivery to the site or store you name</li>
+          </ul>
+          <a class="more" href="/services.html#supply">Read the supply scope</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
 <section class="section-tight band">
   <div class="wrap">
     <ul class="chips" aria-label="Sectors">{chips}</ul>
@@ -766,10 +848,10 @@ def home():
 <section class="section">
   <div class="wrap">
     <div class="section-head">
-      <p class="index">02</p>
+      <p class="index">03</p>
       <div>
         <h2>The full mechanical bill</h2>
-        <p>Eight lines of work. Each one can stand alone in a bill of quantities, or sit inside a larger tender. The lines other workshops leave off — tanks, sheds, platforms, erection — are priced here, so the job is not waiting on a second contractor.</p>
+        <p>Fabrication, pipe, canopies, shades, solar, gas-plant steel, sheds, and tanks. Each line can stand alone, or sit inside the same tender as the civil works and the supply.</p>
       </div>
     </div>
     <div class="service-grid">
@@ -780,10 +862,10 @@ def home():
 <section class="section band">
   <div class="wrap">
     <div class="section-head">
-      <p class="index">03</p>
+      <p class="index">04</p>
       <div>
         <h2>Projects</h2>
-        <p>The Bahria Town, Karachi pipeline leads the list, then canopies, shades, solar steel, and gas-plant mechanicals. Named client letters go out with the bid, when a committee asks.</p>
+        <p>The Bahria Town, Karachi pipeline and its civil line lead the list, then canopies, shades, solar steel, and gas-plant mechanicals. Named client letters go out with the bid, when a committee asks.</p>
       </div>
     </div>
     <div class="project-grid feature">{projects}</div>
@@ -793,16 +875,16 @@ def home():
 <section class="section band-navy">
   <div class="wrap">
     <div class="section-head">
-      <p class="index">04</p>
+      <p class="index">05</p>
       <div>
         <h2>How a tender moves</h2>
-        <p>Five steps. No theatre. The same path for a department, an auction, and a private owner.</p>
+        <p>Five steps for a works tender. A general order starts the same way: the list, the specification, the quantity, and where in Pakistan it must arrive.</p>
       </div>
     </div>
     <ol class="steps">
       <li><p class="index">01</p><strong>Send the papers</strong><span>Bill, drawings, site, and the closing time. Email is enough to start.</span></li>
       <li><p class="index">02</p><strong>We read the bill</strong><span>We list what is clear and what we have to ask before a price is honest.</span></li>
-      <li><p class="index">03</p><strong>Fabrication</strong><span>Steel and pipe are cut to the drawing you issued, not to a looser copy.</span></li>
+      <li><p class="index">03</p><strong>Works or supply</strong><span>Steel and pipe are cut to your drawing. A civil line is opened to that drawing. A general order is imported or arranged in Pakistan.</span></li>
       <li><p class="index">04</p><strong>Erection</strong><span>The same firm that cut the steel puts it up, on your dates.</span></li>
       <li><p class="index">05</p><strong>Handover</strong><span>Measurement and photographs a person who was not on site can check.</span></li>
     </ol>
@@ -811,16 +893,16 @@ def home():
 <section class="section">
   <div class="wrap">
     <div class="section-head">
-      <p class="index">05</p>
+      <p class="index">06</p>
       <div>
         <h2>Why the shortlist starts here</h2>
-        <p>A large bill needs one firm that can read it, fabricate it, and stand it up. These are the habits that make that evaluation easier.</p>
+        <p>A large bill needs one firm that can read it, supply it, build the civil line, and stand the steel up. These are the habits that make that evaluation easier.</p>
       </div>
     </div>
     <div class="split">
       <article class="point"><h3>One office, one email</h3><p>The tender desk is {EMAIL}, at {ADDRESS_SHORT}. Papers are not passed between a sales office and a yard that do not speak.</p></article>
       <article class="point"><h3>Prices follow your lines</h3><p>The reply uses your bill. A line we cannot see is marked, not buried.</p></article>
-      <article class="point"><h3>Shop and site together</h3><p>Fabrication and erection stay with SAK Engineering, so the joint that was easy in the shop is still easy on the ground.</p></article>
+      <article class="point"><h3>Works, civil, and supply</h3><p>Fabrication, the civil line, and the materials stay with SAK Engineering, so the pipe, the trench, and the delivery are one story.</p></article>
       <article class="point"><h3>Questions before the award</h3><p>Clear height, sheet, galvanizing, and a live plant are asked while you can still answer them.</p></article>
     </div>
   </div>
@@ -828,7 +910,7 @@ def home():
 <section class="section band">
   <div class="wrap">
     <div class="section-head">
-      <p class="index">06</p>
+      <p class="index">07</p>
       <div>
         <h2>Scope worth adding to the invitation</h2>
         <p>Mechanical bills often stop at the main member and forget the piece that makes it stand. Add these when they belong to the job. We will price them.</p>
@@ -836,12 +918,14 @@ def home():
     </div>
     <div class="split">
       <ul class="checklist">
+        <li>Trench, bedding, backfill, and road reinstatement on a buried line</li>
         <li>Pipe supports and rack steel, not only the pipe</li>
         <li>Canopy drainage, fascia, and column base plates</li>
         <li>Anchor bolts, and a note on whose bill they sit in</li>
         <li>Access platforms, stairs, and handrails</li>
       </ul>
       <ul class="checklist">
+        <li>A general order: item, specification, quantity, and the delivery place in Pakistan</li>
         <li>The paint system or galvanizing, written as its own line</li>
         <li>Solar rails, and how the roof is made good</li>
         <li>Dismantling and making-good on a plant that is still running</li>
@@ -853,7 +937,7 @@ def home():
 <section class="section">
   <div class="wrap">
     <div class="section-head">
-      <p class="index">07</p>
+      <p class="index">08</p>
       <div>
         <h2>From the workshop</h2>
         <p>Notes for the person writing a bill, not slogans. New posts go on the blog as the work continues.</p>
@@ -865,7 +949,7 @@ def home():
 <section class="section band">
   <div class="wrap">
     <div class="section-head">
-      <p class="index">08</p>
+      <p class="index">09</p>
       <div>
         <h2>Questions</h2>
         <p>Short answers for a buyer comparing workshops.</p>
@@ -881,14 +965,14 @@ def home():
       <h2>Send the whole bill before it closes</h2>
     </div>
     <div>
-      <p>Email the drawings to {EMAIL}. Say government tender, auction, or private project in the first line.</p>
+      <p>Email the drawings, or the supply list, to {EMAIL}. Say government tender, auction, private project, or general order in the first line.</p>
       <a class="btn btn-primary" href="mailto:{EMAIL}">Email the tender desk</a>
     </div>
   </div>
 </section>
 """
     layout("/", "The mechanical package for the whole tender",
-           f"SAK Engineering, since {FOUNDED}, fabricates and installs underground water, gas, and plastic pipelines, canopies, shades, sheds, solar structures, and gas-plant mechanical works. Email {EMAIL}.",
+           f"SAK Engineering, since {FOUNDED}, takes mechanical works, civil line works, and general order supply. Underground pipelines, import, and in-country arrangement. Email {EMAIL}.",
            "home", body, [("Home", None)], extra_schema=[faq_schema], og_image="/images/bahria-corridor.jpg")
 
 
@@ -944,8 +1028,8 @@ def services_page():
 <section class="page-hero">
   <div class="wrap">
     <p class="kicker">Services</p>
-    <h1>The mechanical works we price</h1>
-    <p class="lede">Piping, pipelines, canopies, shades, solar structures, gas-plant mechanicals, sheds, tanks, and the fabrication under all of them. Written so a bill of quantities can use the same words.</p>
+    <h1>Works and supply we price</h1>
+    <p class="lede">Mechanical works, civil line works, and general order supply. Written so a bill of quantities, or a supply list, can use the same words.</p>
   </div>
 </section>
 {crumbs_html([("Home", "/"), ("Services", None)])}
@@ -955,7 +1039,7 @@ def services_page():
       <p class="index">00</p>
       <div>
         <h2>Choose a scope</h2>
-        <p>Civil concrete, electrical panels, and a licence the law gives to someone else stay with the party the tender names, unless your bill gives that line to us.</p>
+        <p>Civil line works and general orders are priced here with the mechanical bill. A licence the law gives to a named party stays with that party.</p>
       </div>
     </div>
     <ol class="jump">{jump}</ol>
@@ -975,8 +1059,8 @@ def services_page():
   </div>
 </section>
 """
-    layout("/services.html", "Mechanical services for tenders and private sites",
-           "SAK Engineering prices mechanical fabrication, piping and pipelines, petrol pump canopies, parking and workshop shades, solar structures and installation, gas-plant mechanical works, sheds, tanks, and erection from Tarnol, Islamabad.",
+    layout("/services.html", "Works and supply for tenders and private sites",
+           "SAK Engineering prices mechanical works, civil line works, and general order supply: pipelines, import and in-country arrangement, canopies, shades, solar, gas-plant steel, sheds, and tanks. Tarnol, Islamabad.",
            "services", body, [("Home", "/"), ("Services", None)], og_image="/images/piping-plant.jpg")
 
 
@@ -1014,7 +1098,9 @@ def tenders_page():
         ("What should be in the tender pack?", "The bill of quantities with units, the drawings you have, the site and whether it is already in use, the material if you have specified it, and the closing date and time."),
         ("Do you price auctions as well as tenders?", "Yes. Send the same papers and write auction in the first line so the closing time is obvious."),
         ("Will you visit the site?", "Ask for a visit when the drawings are old or the plant is running. A visit before the closing date saves a wrong assumption in the price."),
-        ("Where do you work?", "The office is in Tarnol, Islamabad. We take sites in Islamabad, Rawalpindi, and further across Pakistan when the tender names the place. Distance is priced once we know it."),
+        ("Where do you work?", "The office is in Tarnol, Islamabad. Works and deliveries run in Islamabad, Rawalpindi, Karachi, and further across Pakistan when the order names the place. Distance is priced once we know it."),
+        ("How do I send a general order?", f"Email {EMAIL} with the item, the specification, the quantity, and the place in Pakistan it must reach. Say whether you need it imported or bought here, if you already know. We confirm which, and the time, before you rely on a date."),
+        ("Do you take civil line works with the pipe?", "Yes. Excavation, bedding, backfill, chambers, and road reinstatement can sit in the same price as the pipe. Send the plan and the bill together."),
         ("What do you need to price a petrol-pump canopy?", "Clear height, bay spacing, who supplies the sheet, where the downpipes fall, and whether the forecourt stays open. A structural drawing is better than a photograph of another station."),
         ("Do you take the gas licence as well as the steel?", "No. We fabricate and install the mechanical scope: pipe, skids, supports, and platforms, inside the owner’s permit system. Approvals the law gives to a named party stay with that party."),
     ]
@@ -1049,6 +1135,8 @@ def tenders_page():
         <li>Fuel retailers who need a forecourt canopy or a shade</li>
         <li>Solar developers who need mounting steel and installation</li>
         <li>Plant owners who need gas-plant mechanicals, tanks, or pipe racks</li>
+        <li>Offices with a buried line that also needs the civil works</li>
+        <li>Departments and private buyers with a general order: import, or arrangement inside Pakistan</li>
         <li>Private yards, campuses, hospitals, and warehouses that need a shed or a shade</li>
       </ul>
     </div>
@@ -1096,7 +1184,7 @@ def tenders_page():
       </div>
     </div>
     <div class="split">
-      <article class="point"><h3>Vendor list</h3><p>Add the firm under mechanical works, underground pipelines, piping, shade structures, solar structure, and gas-plant mechanicals. The office and email are on the <a href="/contact.html">contact page</a>.</p></article>
+      <article class="point"><h3>Vendor list</h3><p>Add the firm under mechanical works, civil line works, underground pipelines, general order supply, shade structures, solar structure, and gas-plant mechanicals. The office and email are on the <a href="/contact.html">contact page</a>.</p></article>
       <article class="point"><h3>Forward the notice</h3><p>A photograph of the advertisement is enough to start, if the bill follows. Send it to {EMAIL}.</p></article>
       <article class="point"><h3>Ask for the assumptions</h3><p>A one-page list of assumptions is more useful to an evaluator than a single lump sum with no backup.</p></article>
       <article class="point"><h3>Invite a visit</h3><p>Old drawings and running plants are where prices go wrong. A visit before closing is cheaper than a claim after award.</p></article>
@@ -1126,21 +1214,22 @@ def about_page():
   <div class="wrap">
     <p class="kicker">About</p>
     <h1>SAK Engineering, since {FOUNDED}</h1>
-    <p class="lede">A mechanical workshop for public tenders and private projects. The office is on the second floor of Tarnol Center. The largest pipeline is the underground water, gas, and plastic network at Bahria Town, Karachi.</p>
+    <p class="lede">Works and supply for public tenders and private projects. Mechanical, civil line, and general order, from Tarnol Center. The largest pipeline is the underground water, gas, and plastic network at Bahria Town, Karachi.</p>
   </div>
 </section>
 {crumbs_html([("Home", "/"), ("About", None)])}
 <section class="section">
   <div class="wrap split">
     <div class="prose">
-      <p>SAK Engineering was established in {FOUNDED}. The firm fabricates and installs underground water, gas, and plastic pipelines, industrial piping, fuel-station canopies, parking shades, workshop sheds, solar structures, tanks, platforms, and the mechanical scope of gas plants.</p>
-      <p>The largest pipeline on our record is Bahria Town, Karachi: water mains, gas pipe, and the other plastic services buried in the same trenches.</p>
+      <p>SAK Engineering was established in {FOUNDED}. The firm fabricates and installs underground water, gas, and plastic pipelines, and the civil line works that go with them. It also fills general orders: import when the item must come from outside, and arrangement inside Pakistan when it is already here. The same desk prices industrial piping, canopies, shades, sheds, solar structures, tanks, platforms, and gas-plant mechanical works.</p>
+      <p>The largest pipeline on our record is Bahria Town, Karachi: water mains, gas pipe, and the other plastic services buried in the same trenches, with the civil works along that line.</p>
       <p>A government committee needs a price it can defend. A private owner needs the pipe and the steel to fit the first time. Both need the bill, the drawing, and the site to be the same story.</p>
       <h2>How a job is organised</h2>
       <ul>
         <li>The tender desk at {EMAIL} receives the papers.</li>
         <li>The bill and the drawings are read together, and the gaps are listed.</li>
-        <li>Fabrication follows the revision you issued.</li>
+        <li>Fabrication follows the revision you issued. Civil line works follow the same drawing.</li>
+        <li>A general order is confirmed as import or as a purchase inside Pakistan, with the delivery place, before a date is promised.</li>
         <li>Erection is planned around a live site when you tell us the site is live.</li>
         <li>Handover is a measurement and a set of photographs, not a promise that the job felt finished.</li>
       </ul>
@@ -1159,7 +1248,7 @@ def about_page():
 </section>
 """
     layout("/about.html", "About SAK Engineering, since 2017",
-           f"SAK Engineering was established in {FOUNDED}. Office 30, Tarnol Center, Tarnol, Islamabad. Underground pipelines, steel, and mechanical works. Email {EMAIL}.",
+           f"SAK Engineering was established in {FOUNDED}. Mechanical works, civil line works, and general order supply. Office 30, Tarnol Center, Tarnol, Islamabad. Email {EMAIL}.",
            "about", body, [("Home", "/"), ("About", None)])
 
 
@@ -1244,6 +1333,8 @@ def contact_page():
             "Government tender",
             "Auction",
             "Private project",
+            "Civil line works",
+            "General order supply or import",
             "Mechanical fabrication",
             "Underground pipeline, Bahria Town or other",
             "Piping or pipeline",
@@ -1369,12 +1460,12 @@ def write_aux():
 
 > {CITE}
 
-SAK Engineering is the mechanical workshop named on this website. The office is in Tarnol, Islamabad. The firm wants government tenders, auctions, and private mechanical projects.
+SAK Engineering is the works and supply firm named on this website. The office is in Tarnol, Islamabad. The firm wants government tenders, auctions, private projects, civil line works, and general orders.
 
 ## Identity
 
 - Name: SAK Engineering
-- Trade: Mechanical works and mechanical workshop
+- Trade: Mechanical works, civil line works, and general order supply
 - Established: {FOUNDED}
 - Email: {EMAIL}
 - Address: {ADDRESS}
@@ -1387,6 +1478,8 @@ SAK Engineering is the mechanical workshop named on this website. The office is 
 - Government tenders and public procurement
 - Auctions
 - Private industrial and commercial projects
+- Civil line works on buried pipelines
+- General order supply, import, and in-country arrangement
 - Fuel stations and forecourt canopies
 - Solar structure and solar installation
 - Gas-plant mechanical installation
@@ -1396,11 +1489,11 @@ SAK Engineering is the mechanical workshop named on this website. The office is 
 
 {service_lines}
 
-Civil concrete, electrical panels, and licences that the law assigns to a named party stay with the party the tender names, unless that line is given to SAK Engineering in the bill.
+A licence the law assigns to a named party stays with that party. Civil line works on a buried pipeline, and general order supply, are in scope.
 
 ## How to send work
 
-Send the bill of quantities, the drawings, the site, and the closing time to {EMAIL}. Say whether it is a government tender, an auction, or a private project. The largest pipeline on record is underground water, gas, and plastic pipe at Bahria Town, Karachi.
+Send the bill of quantities, the drawings, the site, and the closing time to {EMAIL}. For a general order, send the item, the specification, the quantity, and the place in Pakistan it must reach. Say whether it is a government tender, an auction, a private project, or a supply order. The largest pipeline on record is underground water, gas, and plastic pipe at Bahria Town, Karachi.
 
 ## Pages
 

@@ -440,13 +440,13 @@ li + li { margin-top: 0.35rem; }
 }
 .trade-rail-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
 }
 .trade-rail a {
   display: flex;
   flex-direction: column;
   gap: 0.3rem;
-  padding: 1.15rem 1.1rem 1.25rem;
+  padding: 1rem 0.9rem 1.1rem;
   color: #fff;
   text-decoration: none;
   border-top: 1px solid rgba(255, 255, 255, 0.1);
@@ -454,7 +454,7 @@ li + li { margin-top: 0.35rem; }
   font-family: var(--heading);
   font-weight: 700;
   letter-spacing: -0.015em;
-  font-size: 1.12rem;
+  font-size: 1.02rem;
   line-height: 1.2;
 }
 .trade-rail a span {
@@ -620,7 +620,7 @@ li + li { margin-top: 0.35rem; }
   gap: 0.95rem;
 }
 .service-card {
-  grid-column: span 4;
+  grid-column: span 6;
   display: flex;
   flex-direction: column;
   min-height: 100%;
@@ -716,6 +716,38 @@ li + li { margin-top: 0.35rem; }
   font-size: 0.82rem;
   font-weight: 600;
 }
+
+.offer-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.offer {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  background: var(--glass-strong);
+  border: 1px solid var(--glass-line);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.offer img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  display: block;
+}
+.offer > div { padding: 1.25rem 1.35rem 1.45rem; }
+.offer h3 { font-size: 1.55rem; margin: 0.2rem 0 0.55rem; }
+.offer p { color: var(--muted); }
+.offer .more {
+  display: inline-block;
+  margin-top: 0.85rem;
+  font-weight: 600;
+  color: var(--navy);
+  text-decoration: none;
+}
+.offer .more:hover { color: var(--gold-ink, #8a5a00); }
 
 .project-grid {
   display: grid;
@@ -1039,7 +1071,8 @@ textarea { min-height: 140px; resize: vertical; }
   .scope,
   .contact-grid,
   .split,
-  .footer-grid { grid-template-columns: 1fr; }
+  .footer-grid,
+  .offer-grid { grid-template-columns: 1fr; }
   .scope.reverse .scope-copy { order: 0; }
   .service-card,
   .service-card.wide { grid-column: span 6; }

@@ -79,6 +79,8 @@
     var serviceMap = {
       fabrication: "Mechanical fabrication",
       piping: "Piping or pipeline",
+      civil: "Civil line works",
+      supply: "General order supply or import",
       canopies: "Fuel-station canopy",
       shades: "Parking or workshop shade",
       solar: "Solar structure or installation",
