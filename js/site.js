@@ -79,6 +79,8 @@
     var serviceMap = {
       fabrication: "Mechanical fabrication",
       piping: "Piping or pipeline",
+      foundations: "Foundations",
+      buildings: "Building construction",
       civil: "Civil line works",
       supply: "General order supply or import",
       canopies: "Fuel-station canopy",

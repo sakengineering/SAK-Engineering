@@ -284,7 +284,7 @@ li + li { margin-top: 0.35rem; }
   z-index: -2;
   background:
     linear-gradient(135deg, rgba(5, 10, 48, 0.88) 0%, rgba(5, 10, 48, 0.52) 48%, rgba(48, 90, 150, 0.42) 100%),
-    url("../images/bahria-corridor.jpg") center / cover no-repeat;
+    url("../images/hero-workshop.jpg") center / cover no-repeat;
   animation: ken-burns 22s ease-in-out infinite alternate;
 }
 .hero::after {
@@ -465,6 +465,53 @@ li + li { margin-top: 0.35rem; }
   color: var(--gold);
 }
 .trade-rail a:hover { background: rgba(255, 187, 3, 0.1); color: #fff; }
+
+.desk-grid {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr 0.9fr;
+}
+.desk-grid > div { border-right: 1px solid rgba(255, 255, 255, 0.1); }
+.desk-grid > div:last-child { border-right: 0; }
+.desk-grid h2 {
+  margin: 0;
+  padding: 1.05rem 1.1rem 0.35rem;
+  color: var(--gold);
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.desk-links a {
+  display: flex;
+  gap: 0.75rem;
+  align-items: baseline;
+  padding: 0.72rem 1.1rem;
+  color: #fff;
+  text-decoration: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-family: var(--heading);
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  font-size: 1.02rem;
+  line-height: 1.25;
+}
+.desk-links a span {
+  flex: none;
+  font-family: var(--sans);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  font-size: 0.72rem;
+  color: var(--gold);
+}
+.desk-links a:hover { background: rgba(255, 187, 3, 0.1); color: #fff; }
+
+.service-grid.thirds .service-card { grid-column: span 4; }
+.service-grid.single .service-card { grid-column: span 12; }
+.group-title {
+  margin: 2.4rem 0 0.2rem;
+  font-size: clamp(1.7rem, 2.6vw, 2.2rem);
+}
 
 .page-hero {
   position: relative;
@@ -1072,7 +1119,10 @@ textarea { min-height: 140px; resize: vertical; }
   .contact-grid,
   .split,
   .footer-grid,
-  .offer-grid { grid-template-columns: 1fr; }
+  .offer-grid,
+  .desk-grid { grid-template-columns: 1fr; }
+  .desk-grid > div { border-right: 0; border-top: 1px solid rgba(255, 255, 255, 0.1); }
+  .service-grid.thirds .service-card { grid-column: span 6; }
   .scope.reverse .scope-copy { order: 0; }
   .service-card,
   .service-card.wide { grid-column: span 6; }
@@ -1115,7 +1165,10 @@ textarea { min-height: 140px; resize: vertical; }
 
 @media (max-width: 780px) {
   .topbar-inner { flex-direction: column; align-items: flex-start; padding: 0.4rem 0; }
+  .service-card { grid-column: 1 / -1; }
   .hero-spec,
+  .service-grid.thirds .service-card,
+  .service-grid.single .service-card,
   .service-card,
   .service-card.wide,
   .project-grid,
