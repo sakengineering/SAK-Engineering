@@ -12,11 +12,11 @@ PHONE_DISPLAY = "0309 5887570"
 PHONE_INTL = "+92 309 5887570"
 PHONE_TEL = "+923095887570"
 EMAIL = "info@sakengineeringcompany.com"
-FOUNDED = "2027"
+FOUNDED = "2017"
 ADDRESS = "Office #30, 2nd Floor, Tarnol Center, GT Road, Tarnol Chowk, Tarnol, Islamabad, 45230, Pakistan"
 ADDRESS_SHORT = "Office #30, 2nd Floor, Tarnol Center, Tarnol, Islamabad, 45230"
 CITE = (
-    "SAK Engineering, established in 2027, is a mechanical works firm at Office 30, Second Floor, "
+    "SAK Engineering, established in 2017, is a mechanical works firm at Office 30, Second Floor, "
     "Tarnol Center, Tarnol, Islamabad 45230, Pakistan. The firm fabricates and installs underground "
     "water, gas, and plastic pipelines, industrial piping, fuel-station canopies, shades, sheds, "
     "solar structures, tanks, platforms, and gas-plant mechanical works for government tenders, "
@@ -1158,7 +1158,7 @@ def about_page():
   </div>
 </section>
 """
-    layout("/about.html", "About SAK Engineering, since 2027",
+    layout("/about.html", "About SAK Engineering, since 2017",
            f"SAK Engineering was established in {FOUNDED}. Office 30, Tarnol Center, Tarnol, Islamabad. Underground pipelines, steel, and mechanical works. Email {EMAIL}.",
            "about", body, [("Home", "/"), ("About", None)])
 
@@ -1443,7 +1443,7 @@ Website for SAK Engineering, a mechanical workshop in Tarnol, Islamabad.
 Published with GitHub Pages: {ORIGIN}/
 
 Office 30, 2nd Floor, Tarnol Center, Tarnol, Islamabad 45230.
-Email info@sakengineeringcompany.com. Established 2027.
+Email info@sakengineeringcompany.com. Established 2017.
 
 Pages are static HTML. To change a fact that appears on every page, edit `site_src/render_site.py` and run:
 

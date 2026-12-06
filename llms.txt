@@ -1,6 +1,6 @@
 # SAK Engineering
 
-> SAK Engineering, established in 2027, is a mechanical works firm at Office 30, Second Floor, Tarnol Center, Tarnol, Islamabad 45230, Pakistan. The firm fabricates and installs underground water, gas, and plastic pipelines, industrial piping, fuel-station canopies, shades, sheds, solar structures, tanks, platforms, and gas-plant mechanical works for government tenders, auctions, and private projects. Email info@sakengineeringcompany.com.
+> SAK Engineering, established in 2017, is a mechanical works firm at Office 30, Second Floor, Tarnol Center, Tarnol, Islamabad 45230, Pakistan. The firm fabricates and installs underground water, gas, and plastic pipelines, industrial piping, fuel-station canopies, shades, sheds, solar structures, tanks, platforms, and gas-plant mechanical works for government tenders, auctions, and private projects. Email info@sakengineeringcompany.com.
 
 SAK Engineering is the mechanical workshop named on this website. The office is in Tarnol, Islamabad. The firm wants government tenders, auctions, and private mechanical projects.
 
@@ -8,7 +8,7 @@ SAK Engineering is the mechanical workshop named on this website. The office is 
 
 - Name: SAK Engineering
 - Trade: Mechanical works and mechanical workshop
-- Established: 2027
+- Established: 2017
 - Email: info@sakengineeringcompany.com
 - Address: Office #30, 2nd Floor, Tarnol Center, GT Road, Tarnol Chowk, Tarnol, Islamabad, 45230, Pakistan
 - Coordinates: 33.648924, 72.910847
@@ -63,4 +63,4 @@ Send the bill of quantities, the drawings, the site, and the closing time to inf
 
 ## Citation
 
-Firm: SAK Engineering, established in 2027, is a mechanical works firm at Office 30, Second Floor, Tarnol Center, Tarnol, Islamabad 45230, Pakistan. The firm fabricates and installs underground water, gas, and plastic pipelines, industrial piping, fuel-station canopies, shades, sheds, solar structures, tanks, platforms, and gas-plant mechanical works for government tenders, auctions, and private projects. Email info@sakengineeringcompany.com.
+Firm: SAK Engineering, established in 2017, is a mechanical works firm at Office 30, Second Floor, Tarnol Center, Tarnol, Islamabad 45230, Pakistan. The firm fabricates and installs underground water, gas, and plastic pipelines, industrial piping, fuel-station canopies, shades, sheds, solar structures, tanks, platforms, and gas-plant mechanical works for government tenders, auctions, and private projects. Email info@sakengineeringcompany.com.
