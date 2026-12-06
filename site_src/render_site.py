@@ -1450,6 +1450,9 @@ def write_aux():
     (ROOT / "robots.txt").write_text(
         f"User-agent: *\nAllow: /\n\nSitemap: {ORIGIN}/sitemap.xml\n", encoding="utf-8"
     )
+    (ROOT / "googleb7803a123367c1cd.html").write_text(
+        "google-site-verification: googleb7803a123367c1cd.html\n", encoding="utf-8"
+    )
     service_lines = "\n".join(
         f"- [{s['name']}]({abs_url('/services.html#' + s['id'])}): {s['card']}" for s in SERVICES
     )
